@@ -1,0 +1,42 @@
+{
+ "r1": {
+  "exact": {
+   "all": 0.7203,
+   "drift": 0.0435
+  },
+  "fuzzy": {
+   "all": 0.911,
+   "drift": 0.6957
+  },
+  "prefix": {
+   "all": 0.9449,
+   "drift": 0.8116
+  },
+  "embed": {
+   "all": 0.9025,
+   "drift": 0.6667
+  },
+  "verifier": {
+   "all": 0.9237,
+   "drift": 0.7391
+  }
+ },
+ "sig": {
+  "verifier_vs_exact": [
+   0.2034,
+   0.0
+  ],
+  "verifier_vs_prefix": [
+   -0.0212,
+   0.9543
+  ]
+ },
+ "meta": {
+  "kg_nodes": 590,
+  "records": 590,
+  "test": 236,
+  "test_drift": 69,
+  "auroc_verifier_test": null,
+  "corrupt_frac": 0.5
+ }
+}

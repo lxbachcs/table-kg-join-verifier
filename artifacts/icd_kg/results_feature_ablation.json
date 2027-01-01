@@ -1,0 +1,22 @@
+{
+ "prefix_only": {
+  "all": 0.9831,
+  "drift": 0.9322
+ },
+ "edit_only": {
+  "all": 0.9576,
+  "drift": 0.8305
+ },
+ "embed_only": {
+  "all": 0.9068,
+  "drift": 0.6271
+ },
+ "code_struct": {
+  "all": 0.9831,
+  "drift": 0.9322
+ },
+ "full": {
+  "all": 0.9958,
+  "drift": 0.9831
+ }
+}

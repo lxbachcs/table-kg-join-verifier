@@ -1,0 +1,233 @@
+{
+ "protocol": {
+  "bird_gold": "literal of a col = 'value' condition in the gold SQL, confirmed present in that column",
+  "bird_drift": "normalize(gold) not a substring of normalize(question)",
+  "icd_gold": "Wikidata node whose P494 ICD-10 code is the category of the record's billable code",
+  "icd_drift_type": "assigned by construction: hierarchy / OCR-corrupted / cross-vocabulary (ICD-9 record)",
+  "annotation_samples": [
+   "artifacts/e6/annotation_sample_bird.csv",
+   "artifacts/e6/annotation_sample_icd.csv"
+  ]
+ },
+ "bird": {
+  "n_train": 718,
+  "n_test": 387,
+  "n_test_drift": 38,
+  "by_rho": {
+   "rho_0.00": {
+    "train_instances_corrupted": 0,
+    "recall@1_all": 0.9225,
+    "recall@1_drift": 0.9211,
+    "auroc": 0.9955,
+    "gate_at_0.5": {
+     "tp": 359,
+     "fp": 72,
+     "tn": 16619,
+     "fn": 28,
+     "fn_rate": 0.0724,
+     "fp_rate": 0.0043
+    }
+   },
+   "rho_0.05": {
+    "train_instances_corrupted": 24,
+    "recall@1_all": 0.9173,
+    "recall@1_drift": 0.8421,
+    "auroc": 0.9931,
+    "gate_at_0.5": {
+     "tp": 364,
+     "fp": 74,
+     "tn": 16617,
+     "fn": 23,
+     "fn_rate": 0.0594,
+     "fp_rate": 0.0044
+    }
+   },
+   "rho_0.10": {
+    "train_instances_corrupted": 67,
+    "recall@1_all": 0.9225,
+    "recall@1_drift": 0.8421,
+    "auroc": 0.9916,
+    "gate_at_0.5": {
+     "tp": 347,
+     "fp": 65,
+     "tn": 16626,
+     "fn": 40,
+     "fn_rate": 0.1034,
+     "fp_rate": 0.0039
+    }
+   },
+   "rho_0.20": {
+    "train_instances_corrupted": 146,
+    "recall@1_all": 0.8863,
+    "recall@1_drift": 0.8158,
+    "auroc": 0.9907,
+    "gate_at_0.5": {
+     "tp": 327,
+     "fp": 67,
+     "tn": 16624,
+     "fn": 60,
+     "fn_rate": 0.155,
+     "fp_rate": 0.004
+    }
+   }
+  }
+ },
+ "icd": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "n_test": 180,
+    "rho_0.00": {
+     "train_corrupted": 0,
+     "of_which_sibling": 0,
+     "recall@1": 0.8833,
+     "fp_rate": 0.0014,
+     "fn_rate": 0.0889
+    },
+    "rho_0.05": {
+     "train_corrupted": 15,
+     "of_which_sibling": 7,
+     "recall@1": 0.8833,
+     "fp_rate": 0.0008,
+     "fn_rate": 0.1111
+    },
+    "rho_0.10": {
+     "train_corrupted": 24,
+     "of_which_sibling": 8,
+     "recall@1": 0.9,
+     "fp_rate": 0.0004,
+     "fn_rate": 0.1111
+    },
+    "rho_0.20": {
+     "train_corrupted": 58,
+     "of_which_sibling": 16,
+     "recall@1": 0.8889,
+     "fp_rate": 0.0004,
+     "fn_rate": 0.1056
+    }
+   },
+   {
+    "seed": 1,
+    "n_test": 180,
+    "rho_0.00": {
+     "train_corrupted": 0,
+     "of_which_sibling": 0,
+     "recall@1": 0.9389,
+     "fp_rate": 0.0003,
+     "fn_rate": 0.1
+    },
+    "rho_0.05": {
+     "train_corrupted": 20,
+     "of_which_sibling": 5,
+     "recall@1": 0.95,
+     "fp_rate": 0.0002,
+     "fn_rate": 0.1056
+    },
+    "rho_0.10": {
+     "train_corrupted": 26,
+     "of_which_sibling": 6,
+     "recall@1": 0.9333,
+     "fp_rate": 0.0001,
+     "fn_rate": 0.1111
+    },
+    "rho_0.20": {
+     "train_corrupted": 52,
+     "of_which_sibling": 12,
+     "recall@1": 0.9222,
+     "fp_rate": 0.0001,
+     "fn_rate": 0.1722
+    }
+   },
+   {
+    "seed": 2,
+    "n_test": 180,
+    "rho_0.00": {
+     "train_corrupted": 0,
+     "of_which_sibling": 0,
+     "recall@1": 0.9056,
+     "fp_rate": 0.0005,
+     "fn_rate": 0.1
+    },
+    "rho_0.05": {
+     "train_corrupted": 17,
+     "of_which_sibling": 2,
+     "recall@1": 0.9111,
+     "fp_rate": 0.0001,
+     "fn_rate": 0.1167
+    },
+    "rho_0.10": {
+     "train_corrupted": 20,
+     "of_which_sibling": 5,
+     "recall@1": 0.9,
+     "fp_rate": 0.0002,
+     "fn_rate": 0.1167
+    },
+    "rho_0.20": {
+     "train_corrupted": 57,
+     "of_which_sibling": 10,
+     "recall@1": 0.8944,
+     "fp_rate": 0.0001,
+     "fn_rate": 0.15
+    }
+   }
+  ],
+  "aggregate": {
+   "rho_0.00": {
+    "recall@1": {
+     "mean": 0.9093,
+     "sd": 0.028
+    },
+    "fp_rate": {
+     "mean": 0.0007,
+     "sd": 0.0006
+    },
+    "fn_rate": {
+     "mean": 0.0963,
+     "sd": 0.0064
+    }
+   },
+   "rho_0.05": {
+    "recall@1": {
+     "mean": 0.9148,
+     "sd": 0.0335
+    },
+    "fp_rate": {
+     "mean": 0.0004,
+     "sd": 0.0004
+    },
+    "fn_rate": {
+     "mean": 0.1111,
+     "sd": 0.0056
+    }
+   },
+   "rho_0.10": {
+    "recall@1": {
+     "mean": 0.9111,
+     "sd": 0.0192
+    },
+    "fp_rate": {
+     "mean": 0.0002,
+     "sd": 0.0002
+    },
+    "fn_rate": {
+     "mean": 0.113,
+     "sd": 0.0032
+    }
+   },
+   "rho_0.20": {
+    "recall@1": {
+     "mean": 0.9018,
+     "sd": 0.0179
+    },
+    "fp_rate": {
+     "mean": 0.0002,
+     "sd": 0.0002
+    },
+    "fn_rate": {
+     "mean": 0.1426,
+     "sd": 0.0339
+    }
+   }
+  }
+ }
+}

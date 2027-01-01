@@ -1,0 +1,87 @@
+{
+  "threshold_sensitivity": {
+    "0.3": {
+      "prec": 0.933,
+      "rec": 1.0,
+      "f1": 0.965
+    },
+    "0.4": {
+      "prec": 0.933,
+      "rec": 1.0,
+      "f1": 0.965
+    },
+    "0.5": {
+      "prec": 0.933,
+      "rec": 1.0,
+      "f1": 0.965
+    },
+    "0.6": {
+      "prec": 0.937,
+      "rec": 1.0,
+      "f1": 0.967
+    },
+    "0.7": {
+      "prec": 0.957,
+      "rec": 0.945,
+      "f1": 0.951
+    }
+  },
+  "leakage": {
+    "n_test": 236,
+    "share_category_with_train": 0.411,
+    "share_gold_node_with_train": 0.195,
+    "share_exact_code_with_train": 0.013
+  },
+  "regime_detector": {
+    "n": 1180,
+    "detector_cv_accuracy": 0.9975,
+    "majority_baseline": 0.5
+  },
+  "retrieval_noise": {
+    "0.00": {
+      "nv_wrong": 0.004,
+      "ver_wrong": 0.004,
+      "ver_abstain": 0.0
+    },
+    "0.25": {
+      "nv_wrong": 0.28,
+      "ver_wrong": 0.021,
+      "ver_abstain": 0.258
+    },
+    "0.50": {
+      "nv_wrong": 0.479,
+      "ver_wrong": 0.051,
+      "ver_abstain": 0.428
+    },
+    "0.75": {
+      "nv_wrong": 0.767,
+      "ver_wrong": 0.064,
+      "ver_abstain": 0.703
+    },
+    "1.00": {
+      "nv_wrong": 1.0,
+      "ver_wrong": 0.089,
+      "ver_abstain": 0.911
+    }
+  },
+  "ann_scalability": {
+    "dim": 384,
+    "by_size": [
+      {
+        "N": 10000,
+        "exact_ms": 0.036,
+        "ann_ms": 0.016
+      },
+      {
+        "N": 100000,
+        "exact_ms": 0.344,
+        "ann_ms": 0.012
+      },
+      {
+        "N": 1000000,
+        "exact_ms": 28.041,
+        "ann_ms": 0.48
+      }
+    ]
+  }
+}

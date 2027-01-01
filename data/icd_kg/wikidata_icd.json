@@ -1,0 +1,6496 @@
+{
+"results": {
+"bindings": [
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1399293"
+},
+"itemLabel": {
+"value": "Binswanger's disease"
+},
+"icd": {
+"value": "I67.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1405631"
+},
+"itemLabel": {
+"value": "fever of unknown origin"
+},
+"icd": {
+"value": "R50"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1410851"
+},
+"itemLabel": {
+"value": "fibromatosis"
+},
+"icd": {
+"value": "M72.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1412657"
+},
+"itemLabel": {
+"value": "petechia"
+},
+"icd": {
+"value": "R23.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1419347"
+},
+"itemLabel": {
+"value": "puerperal infection"
+},
+"icd": {
+"value": "O85"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1425208"
+},
+"itemLabel": {
+"value": "hallux rigidus"
+},
+"icd": {
+"value": "M20.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1432717"
+},
+"itemLabel": {
+"value": "catatonic schizophrenia"
+},
+"icd": {
+"value": "F20.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1436099"
+},
+"itemLabel": {
+"value": "nymphomania"
+},
+"icd": {
+"value": "F52.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1444550"
+},
+"itemLabel": {
+"value": "arteriosclerotic heart disease"
+},
+"icd": {
+"value": "I20-I25"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1453767"
+},
+"itemLabel": {
+"value": "Fregoli delusion"
+},
+"icd": {
+"value": "F22"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1459798"
+},
+"itemLabel": {
+"value": "Keratoglobus"
+},
+"icd": {
+"value": "Q15.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1467339"
+},
+"itemLabel": {
+"value": "hypertriglyceridemia"
+},
+"icd": {
+"value": "E78.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1467339"
+},
+"itemLabel": {
+"value": "hypertriglyceridemia"
+},
+"icd": {
+"value": "E78.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1467339"
+},
+"itemLabel": {
+"value": "hypertriglyceridemia"
+},
+"icd": {
+"value": "E78.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1472019"
+},
+"itemLabel": {
+"value": "apparent life-threatening event syndrome"
+},
+"icd": {
+"value": "P28"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1494009"
+},
+"itemLabel": {
+"value": "pulmonary cyst"
+},
+"icd": {
+"value": "J98.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1496114"
+},
+"itemLabel": {
+"value": "overload disease"
+},
+"icd": {
+"value": "E88.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1506572"
+},
+"itemLabel": {
+"value": "atrial flutter"
+},
+"icd": {
+"value": "I48"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1510899"
+},
+"itemLabel": {
+"value": "hemoperitoneum"
+},
+"icd": {
+"value": "K66.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1516434"
+},
+"itemLabel": {
+"value": "Infant toxicosis"
+},
+"icd": {
+"value": "P74.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1524166"
+},
+"itemLabel": {
+"value": "pigeon toe"
+},
+"icd": {
+"value": "Q66.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1529650"
+},
+"itemLabel": {
+"value": "vitreous hemorrhage"
+},
+"icd": {
+"value": "H43.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1550742"
+},
+"itemLabel": {
+"value": "genu varum"
+},
+"icd": {
+"value": "Q74.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1550742"
+},
+"itemLabel": {
+"value": "genu varum"
+},
+"icd": {
+"value": "Q68.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1550742"
+},
+"itemLabel": {
+"value": "genu varum"
+},
+"icd": {
+"value": "Q68.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1561647"
+},
+"itemLabel": {
+"value": "congenital aplasia of the vas deferens"
+},
+"icd": {
+"value": "Q55.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1572538"
+},
+"itemLabel": {
+"value": "nephroptosis"
+},
+"icd": {
+"value": "N28.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1573613"
+},
+"itemLabel": {
+"value": "venous ulcer"
+},
+"icd": {
+"value": "I83.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1573613"
+},
+"itemLabel": {
+"value": "venous ulcer"
+},
+"icd": {
+"value": "I83.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1581308"
+},
+"itemLabel": {
+"value": "conductive hearing loss"
+},
+"icd": {
+"value": "H90.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1581308"
+},
+"itemLabel": {
+"value": "conductive hearing loss"
+},
+"icd": {
+"value": "H90.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1593600"
+},
+"itemLabel": {
+"value": "Reflux nephropathy"
+},
+"icd": {
+"value": "N13.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1593600"
+},
+"itemLabel": {
+"value": "Reflux nephropathy"
+},
+"icd": {
+"value": "N11.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1593600"
+},
+"itemLabel": {
+"value": "Reflux nephropathy"
+},
+"icd": {
+"value": "N13.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1613885"
+},
+"itemLabel": {
+"value": "herpesviral encephalitis"
+},
+"icd": {
+"value": "B00.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1614115"
+},
+"itemLabel": {
+"value": "hypervolemia"
+},
+"icd": {
+"value": "E87.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1620193"
+},
+"itemLabel": {
+"value": "cerebral degeneration"
+},
+"icd": {
+"value": "G31.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1620206"
+},
+"itemLabel": {
+"value": "brainstem disease"
+},
+"icd": {
+"value": "G93.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1620594"
+},
+"itemLabel": {
+"value": "hirsutism"
+},
+"icd": {
+"value": "L68.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1632678"
+},
+"itemLabel": {
+"value": "Mallory\u2013Weiss syndrome"
+},
+"icd": {
+"value": "K22.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1635732"
+},
+"itemLabel": {
+"value": "Slocumb's syndrome"
+},
+"icd": {
+"value": "E27.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1640632"
+},
+"itemLabel": {
+"value": "Labial fusion"
+},
+"icd": {
+"value": "Q52.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1641328"
+},
+"itemLabel": {
+"value": "factitious hypoglycemia"
+},
+"icd": {
+"value": "E16.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1641328"
+},
+"itemLabel": {
+"value": "factitious hypoglycemia"
+},
+"icd": {
+"value": "F68.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1664923"
+},
+"itemLabel": {
+"value": "kraurosis vulvae"
+},
+"icd": {
+"value": "N90.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1665961"
+},
+"itemLabel": {
+"value": "intercostal neuralgia"
+},
+"icd": {
+"value": "G58.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1671489"
+},
+"itemLabel": {
+"value": "fructose malabsorption"
+},
+"icd": {
+"value": "E74.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1671598"
+},
+"itemLabel": {
+"value": "intrauterine growth restriction"
+},
+"icd": {
+"value": "P05.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1687472"
+},
+"itemLabel": {
+"value": "vesicle"
+},
+"icd": {
+"value": "T14.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1688105"
+},
+"itemLabel": {
+"value": "Freiberg disease"
+},
+"icd": {
+"value": "M92.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1729124"
+},
+"itemLabel": {
+"value": "cardiomegaly"
+},
+"icd": {
+"value": "I51.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1734755"
+},
+"itemLabel": {
+"value": "carcinoid tumor"
+},
+"icd": {
+"value": "C75"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1734755"
+},
+"itemLabel": {
+"value": "carcinoid tumor"
+},
+"icd": {
+"value": "E34.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1741331"
+},
+"itemLabel": {
+"value": "receptive aphasia"
+},
+"icd": {
+"value": "F80.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1746068"
+},
+"itemLabel": {
+"value": "clavicle fracture"
+},
+"icd": {
+"value": "S42.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1753467"
+},
+"itemLabel": {
+"value": "pathologic fracture"
+},
+"icd": {
+"value": "M80"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1756659"
+},
+"itemLabel": {
+"value": "medication overuse headache"
+},
+"icd": {
+"value": "G44.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1758624"
+},
+"itemLabel": {
+"value": "pseudarthrosis"
+},
+"icd": {
+"value": "M84.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1758624"
+},
+"itemLabel": {
+"value": "pseudarthrosis"
+},
+"icd": {
+"value": "M96.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1759560"
+},
+"itemLabel": {
+"value": "microtia"
+},
+"icd": {
+"value": "Q17.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1760294"
+},
+"itemLabel": {
+"value": "trigonocephaly"
+},
+"icd": {
+"value": "Q75.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1762339"
+},
+"itemLabel": {
+"value": "deep vein thrombosis"
+},
+"icd": {
+"value": "I80.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1764657"
+},
+"itemLabel": {
+"value": "malum perforans"
+},
+"icd": {
+"value": "L97"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1765564"
+},
+"itemLabel": {
+"value": "septic shock"
+},
+"icd": {
+"value": "R57.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1777118"
+},
+"itemLabel": {
+"value": "knee osteoarthritis"
+},
+"icd": {
+"value": "M17"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1779438"
+},
+"itemLabel": {
+"value": "piblokto"
+},
+"icd": {
+"value": "F44.88"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1779438"
+},
+"itemLabel": {
+"value": "piblokto"
+},
+"icd": {
+"value": "F44.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q951639"
+},
+"itemLabel": {
+"value": "dissociative fugue"
+},
+"icd": {
+"value": "F44.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q955454"
+},
+"itemLabel": {
+"value": "coxa valga"
+},
+"icd": {
+"value": "Q65.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q955454"
+},
+"itemLabel": {
+"value": "coxa valga"
+},
+"icd": {
+"value": "M21.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q961331"
+},
+"itemLabel": {
+"value": "pilonidal cyst"
+},
+"icd": {
+"value": "L05"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q970208"
+},
+"itemLabel": {
+"value": "liver failure"
+},
+"icd": {
+"value": "K72.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q979049"
+},
+"itemLabel": {
+"value": "erythema marginatum"
+},
+"icd": {
+"value": "L53.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1016288"
+},
+"itemLabel": {
+"value": "buried bumper syndrome"
+},
+"icd": {
+"value": "T85.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1024546"
+},
+"itemLabel": {
+"value": "cancer of unknown primary origin"
+},
+"icd": {
+"value": "C80.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1035226"
+},
+"itemLabel": {
+"value": "Caput medusae"
+},
+"icd": {
+"value": "I86.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1036696"
+},
+"itemLabel": {
+"value": "hypothermia"
+},
+"icd": {
+"value": "T68"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1056457"
+},
+"itemLabel": {
+"value": "cervicobrachial neuralgia"
+},
+"icd": {
+"value": "M53.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1068323"
+},
+"itemLabel": {
+"value": "temporomandibular joint syndrome"
+},
+"icd": {
+"value": "M26.60"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1069694"
+},
+"itemLabel": {
+"value": "retroverted uterus"
+},
+"icd": {
+"value": "N85.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1088059"
+},
+"itemLabel": {
+"value": "chronic allograft nephropathy"
+},
+"icd": {
+"value": "N18.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1103561"
+},
+"itemLabel": {
+"value": "Clutton's joints"
+},
+"icd": {
+"value": "M03.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1106843"
+},
+"itemLabel": {
+"value": "caffeine dependence"
+},
+"icd": {
+"value": "F15.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1110590"
+},
+"itemLabel": {
+"value": "hypermobility syndrome"
+},
+"icd": {
+"value": "M35.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129105"
+},
+"itemLabel": {
+"value": "diabetic nephropathy"
+},
+"icd": {
+"value": "E10.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129121"
+},
+"itemLabel": {
+"value": "splenomegaly"
+},
+"icd": {
+"value": "Q89.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129121"
+},
+"itemLabel": {
+"value": "splenomegaly"
+},
+"icd": {
+"value": "R16.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129338"
+},
+"itemLabel": {
+"value": "granuloma"
+},
+"icd": {
+"value": "L92"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1138267"
+},
+"itemLabel": {
+"value": "coxa vara"
+},
+"icd": {
+"value": "M21.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1147182"
+},
+"itemLabel": {
+"value": "fecal incontinence"
+},
+"icd": {
+"value": "R15"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1199732"
+},
+"itemLabel": {
+"value": "xanthoma"
+},
+"icd": {
+"value": "K13.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1200233"
+},
+"itemLabel": {
+"value": "dermatochalasis"
+},
+"icd": {
+"value": "H02.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1200233"
+},
+"itemLabel": {
+"value": "dermatochalasis"
+},
+"icd": {
+"value": "Q10.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1209892"
+},
+"itemLabel": {
+"value": "colorectal polyp"
+},
+"icd": {
+"value": "K63.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1219219"
+},
+"itemLabel": {
+"value": "ulcer of esophagus"
+},
+"icd": {
+"value": "K22.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1260186"
+},
+"itemLabel": {
+"value": "hepatosplenomegaly"
+},
+"icd": {
+"value": "R16.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1264268"
+},
+"itemLabel": {
+"value": "stannosis"
+},
+"icd": {
+"value": "J63.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1268495"
+},
+"itemLabel": {
+"value": "metrorrhagia"
+},
+"icd": {
+"value": "N92.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1268495"
+},
+"itemLabel": {
+"value": "metrorrhagia"
+},
+"icd": {
+"value": "N92.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1275814"
+},
+"itemLabel": {
+"value": "konzo"
+},
+"icd": {
+"value": "T62.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1277281"
+},
+"itemLabel": {
+"value": "oroantral fistula"
+},
+"icd": {
+"value": "J01.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1286499"
+},
+"itemLabel": {
+"value": "dust mite allergy"
+},
+"icd": {
+"value": "T78.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1297985"
+},
+"itemLabel": {
+"value": "brain herniation"
+},
+"icd": {
+"value": "G93.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1320276"
+},
+"itemLabel": {
+"value": "hypovolemia"
+},
+"icd": {
+"value": "E86"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1320276"
+},
+"itemLabel": {
+"value": "hypovolemia"
+},
+"icd": {
+"value": "R57.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1320276"
+},
+"itemLabel": {
+"value": "hypovolemia"
+},
+"icd": {
+"value": "T81.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1324592"
+},
+"itemLabel": {
+"value": "laryngospasm"
+},
+"icd": {
+"value": "J38.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1330254"
+},
+"itemLabel": {
+"value": "Dupuytren's contracture"
+},
+"icd": {
+"value": "M72.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1338684"
+},
+"itemLabel": {
+"value": "tension headache"
+},
+"icd": {
+"value": "G44.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1339539"
+},
+"itemLabel": {
+"value": "empyema"
+},
+"icd": {
+"value": "J86.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1344603"
+},
+"itemLabel": {
+"value": "enterohaemorrhagic Escherichia coli infection"
+},
+"icd": {
+"value": "A04.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1350326"
+},
+"itemLabel": {
+"value": "frostbite"
+},
+"icd": {
+"value": "T33"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1350326"
+},
+"itemLabel": {
+"value": "frostbite"
+},
+"icd": {
+"value": "T35"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1351381"
+},
+"itemLabel": {
+"value": "ototoxicity"
+},
+"icd": {
+"value": "H91.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1363741"
+},
+"itemLabel": {
+"value": "erythroderma"
+},
+"icd": {
+"value": "L26"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1365091"
+},
+"itemLabel": {
+"value": "steatosis"
+},
+"icd": {
+"value": "E88.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1367304"
+},
+"itemLabel": {
+"value": "air embolism"
+},
+"icd": {
+"value": "O88.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1367304"
+},
+"itemLabel": {
+"value": "air embolism"
+},
+"icd": {
+"value": "T79.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1368943"
+},
+"itemLabel": {
+"value": "cerebral hemorrhage"
+},
+"icd": {
+"value": "I61"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1368943"
+},
+"itemLabel": {
+"value": "cerebral hemorrhage"
+},
+"icd": {
+"value": "P10.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q12204"
+},
+"itemLabel": {
+"value": "tuberculosis"
+},
+"icd": {
+"value": "A15-A19"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q16485"
+},
+"itemLabel": {
+"value": "De Quervain's thyroiditis"
+},
+"icd": {
+"value": "E06.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q16488"
+},
+"itemLabel": {
+"value": "postpartum thyroiditis"
+},
+"icd": {
+"value": "O90.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q25787"
+},
+"itemLabel": {
+"value": "recurrent miscarriage"
+},
+"icd": {
+"value": "N96"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28693"
+},
+"itemLabel": {
+"value": "miscarriage"
+},
+"icd": {
+"value": "O03"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q33121"
+},
+"itemLabel": {
+"value": "serum sickness"
+},
+"icd": {
+"value": "T80.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q53829"
+},
+"itemLabel": {
+"value": "thyroid nodule"
+},
+"icd": {
+"value": "E04.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q53829"
+},
+"itemLabel": {
+"value": "thyroid nodule"
+},
+"icd": {
+"value": "E05.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q53829"
+},
+"itemLabel": {
+"value": "thyroid nodule"
+},
+"icd": {
+"value": "E05.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q56002"
+},
+"itemLabel": {
+"value": "ventricular tachycardia"
+},
+"icd": {
+"value": "I47.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q68833"
+},
+"itemLabel": {
+"value": "bone fracture"
+},
+"icd": {
+"value": "T14.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q81867"
+},
+"itemLabel": {
+"value": "albinism"
+},
+"icd": {
+"value": "E70.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q101971"
+},
+"itemLabel": {
+"value": "wart"
+},
+"icd": {
+"value": "B07"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q117060"
+},
+"itemLabel": {
+"value": "spasticity"
+},
+"icd": {
+"value": "R25.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q120395"
+},
+"itemLabel": {
+"value": "dyspareunia"
+},
+"icd": {
+"value": "N94.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q124407"
+},
+"itemLabel": {
+"value": "type-1 diabetes"
+},
+"icd": {
+"value": "E10"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q127664"
+},
+"itemLabel": {
+"value": "febrile seizure"
+},
+"icd": {
+"value": "R56.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q138885"
+},
+"itemLabel": {
+"value": "traveler's diarrhea"
+},
+"icd": {
+"value": "A09"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q142807"
+},
+"itemLabel": {
+"value": "floater"
+},
+"icd": {
+"value": "H43.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q143925"
+},
+"itemLabel": {
+"value": "toothache"
+},
+"icd": {
+"value": "K08.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q160796"
+},
+"itemLabel": {
+"value": "delirium"
+},
+"icd": {
+"value": "F05"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q163469"
+},
+"itemLabel": {
+"value": "pneumoperitoneum"
+},
+"icd": {
+"value": "K66.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q166907"
+},
+"itemLabel": {
+"value": "cluster headache"
+},
+"icd": {
+"value": "G44.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q180777"
+},
+"itemLabel": {
+"value": "uterine prolapse"
+},
+"icd": {
+"value": "N81.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q181923"
+},
+"itemLabel": {
+"value": "attention deficit hyperactivity disorder"
+},
+"icd": {
+"value": "F90.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q188611"
+},
+"itemLabel": {
+"value": "hypomania"
+},
+"icd": {
+"value": "F30.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q189389"
+},
+"itemLabel": {
+"value": "aneurysm"
+},
+"icd": {
+"value": "I72"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q192579"
+},
+"itemLabel": {
+"value": "jet lag"
+},
+"icd": {
+"value": "G47.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q194101"
+},
+"itemLabel": {
+"value": "dwarfism"
+},
+"icd": {
+"value": "Q77.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q194101"
+},
+"itemLabel": {
+"value": "dwarfism"
+},
+"icd": {
+"value": "E34.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q194101"
+},
+"itemLabel": {
+"value": "dwarfism"
+},
+"icd": {
+"value": "E45.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q196781"
+},
+"itemLabel": {
+"value": "cervical syndrome"
+},
+"icd": {
+"value": "M50.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q196788"
+},
+"itemLabel": {
+"value": "cervical intraepithelial neoplasia"
+},
+"icd": {
+"value": "N87"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q196788"
+},
+"itemLabel": {
+"value": "cervical intraepithelial neoplasia"
+},
+"icd": {
+"value": "D06"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q209522"
+},
+"itemLabel": {
+"value": "binge eating disorder"
+},
+"icd": {
+"value": "F50.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q209647"
+},
+"itemLabel": {
+"value": "delirium tremens"
+},
+"icd": {
+"value": "F10.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q216866"
+},
+"itemLabel": {
+"value": "conjoined twins"
+},
+"icd": {
+"value": "Q89.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q221463"
+},
+"itemLabel": {
+"value": "mesenteric ischemia"
+},
+"icd": {
+"value": "K55.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q225957"
+},
+"itemLabel": {
+"value": "dysarthria"
+},
+"icd": {
+"value": "R47.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q266018"
+},
+"itemLabel": {
+"value": "acute coronary syndrome"
+},
+"icd": {
+"value": "I20.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q268594"
+},
+"itemLabel": {
+"value": "stupor"
+},
+"icd": {
+"value": "F44.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q268594"
+},
+"itemLabel": {
+"value": "stupor"
+},
+"icd": {
+"value": "R40.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q281490"
+},
+"itemLabel": {
+"value": "urinary incontinence"
+},
+"icd": {
+"value": "R32"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q281490"
+},
+"itemLabel": {
+"value": "urinary incontinence"
+},
+"icd": {
+"value": "N39.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q281490"
+},
+"itemLabel": {
+"value": "urinary incontinence"
+},
+"icd": {
+"value": "N39.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q318005"
+},
+"itemLabel": {
+"value": "nocturnal enuresis"
+},
+"icd": {
+"value": "F98.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q322370"
+},
+"itemLabel": {
+"value": "ablepharon"
+},
+"icd": {
+"value": "Q10.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q340548"
+},
+"itemLabel": {
+"value": "achlorhydria"
+},
+"icd": {
+"value": "K31.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q341201"
+},
+"itemLabel": {
+"value": "achylia"
+},
+"icd": {
+"value": "K86.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q356713"
+},
+"itemLabel": {
+"value": "aspergilloma"
+},
+"icd": {
+"value": "B44"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q360035"
+},
+"itemLabel": {
+"value": "dhat syndrome"
+},
+"icd": {
+"value": "F48.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q369262"
+},
+"itemLabel": {
+"value": "growth hormone deficiency"
+},
+"icd": {
+"value": "E23.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q377493"
+},
+"itemLabel": {
+"value": "selective mutism"
+},
+"icd": {
+"value": "F94.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q388626"
+},
+"itemLabel": {
+"value": "sleepwalking"
+},
+"icd": {
+"value": "F51.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q390217"
+},
+"itemLabel": {
+"value": "Agalactia"
+},
+"icd": {
+"value": "O92.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q390217"
+},
+"itemLabel": {
+"value": "Agalactia"
+},
+"icd": {
+"value": "O92.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q397554"
+},
+"itemLabel": {
+"value": "agrypnia excitata"
+},
+"icd": {
+"value": "G47"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q397554"
+},
+"itemLabel": {
+"value": "agrypnia excitata"
+},
+"icd": {
+"value": "G47.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q420804"
+},
+"itemLabel": {
+"value": "acrodermatitis chronica atrophicans"
+},
+"icd": {
+"value": "L90.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q420915"
+},
+"itemLabel": {
+"value": "acroparesthesia"
+},
+"icd": {
+"value": "I73.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q423927"
+},
+"itemLabel": {
+"value": "hypervitaminosis"
+},
+"icd": {
+"value": "E67"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q424317"
+},
+"itemLabel": {
+"value": "acute abdomen"
+},
+"icd": {
+"value": "R10.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q448747"
+},
+"itemLabel": {
+"value": "alveolitis"
+},
+"icd": {
+"value": "J67"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q460591"
+},
+"itemLabel": {
+"value": "decompression sickness"
+},
+"icd": {
+"value": "T70.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q471812"
+},
+"itemLabel": {
+"value": "colour vision deficiency"
+},
+"icd": {
+"value": "H53.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q472664"
+},
+"itemLabel": {
+"value": "cretinism"
+},
+"icd": {
+"value": "E00"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q475086"
+},
+"itemLabel": {
+"value": "aggressive fibromatosis"
+},
+"icd": {
+"value": "D48.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q478389"
+},
+"itemLabel": {
+"value": "abnormal kyphosis"
+},
+"icd": {
+"value": "M40.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q486485"
+},
+"itemLabel": {
+"value": "anasarka"
+},
+"icd": {
+"value": "R60.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q495068"
+},
+"itemLabel": {
+"value": "Todd's paresis"
+},
+"icd": {
+"value": "G83.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q499857"
+},
+"itemLabel": {
+"value": "hibernoma"
+},
+"icd": {
+"value": "D17"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q510236"
+},
+"itemLabel": {
+"value": "neurasthenia"
+},
+"icd": {
+"value": "F48.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q511818"
+},
+"itemLabel": {
+"value": "tetany"
+},
+"icd": {
+"value": "R29.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q525075"
+},
+"itemLabel": {
+"value": "hamartoma"
+},
+"icd": {
+"value": "Q85.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q552233"
+},
+"itemLabel": {
+"value": "ovarian torsion"
+},
+"icd": {
+"value": "N83.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q558404"
+},
+"itemLabel": {
+"value": "alcoholic liver disease"
+},
+"icd": {
+"value": "K70"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q558623"
+},
+"itemLabel": {
+"value": "aphakia"
+},
+"icd": {
+"value": "Q12.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q558623"
+},
+"itemLabel": {
+"value": "aphakia"
+},
+"icd": {
+"value": "H27.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q565276"
+},
+"itemLabel": {
+"value": "sciatica"
+},
+"icd": {
+"value": "M54.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q565276"
+},
+"itemLabel": {
+"value": "sciatica"
+},
+"icd": {
+"value": "M54.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q580754"
+},
+"itemLabel": {
+"value": "self-defeating personality disorder"
+},
+"icd": {
+"value": "F60.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q586878"
+},
+"itemLabel": {
+"value": "omphalitis of newborn"
+},
+"icd": {
+"value": "P38"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q589612"
+},
+"itemLabel": {
+"value": "myxoma"
+},
+"icd": {
+"value": "D21.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q593277"
+},
+"itemLabel": {
+"value": "chemotherapy-induced acral erythema"
+},
+"icd": {
+"value": "Y43.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q593277"
+},
+"itemLabel": {
+"value": "chemotherapy-induced acral erythema"
+},
+"icd": {
+"value": "Y43.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q605576"
+},
+"itemLabel": {
+"value": "May\u2013Thurner syndrome"
+},
+"icd": {
+"value": "I87.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q615363"
+},
+"itemLabel": {
+"value": "torticollis"
+},
+"icd": {
+"value": "M43.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q621053"
+},
+"itemLabel": {
+"value": "taijin kyofusho"
+},
+"icd": {
+"value": "F40.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q621053"
+},
+"itemLabel": {
+"value": "taijin kyofusho"
+},
+"icd": {
+"value": "F40.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q625506"
+},
+"itemLabel": {
+"value": "preterm birth"
+},
+"icd": {
+"value": "O60.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q625935"
+},
+"itemLabel": {
+"value": "hip dysplasia"
+},
+"icd": {
+"value": "Q65"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q629515"
+},
+"itemLabel": {
+"value": "stimulant psychosis"
+},
+"icd": {
+"value": "F14.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q629515"
+},
+"itemLabel": {
+"value": "stimulant psychosis"
+},
+"icd": {
+"value": "F15.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q640836"
+},
+"itemLabel": {
+"value": "Lujan\u2013Fryns syndrome"
+},
+"icd": {
+"value": "F70.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q653200"
+},
+"itemLabel": {
+"value": "flat feet"
+},
+"icd": {
+"value": "M21.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q653200"
+},
+"itemLabel": {
+"value": "flat feet"
+},
+"icd": {
+"value": "Q66.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q653383"
+},
+"itemLabel": {
+"value": "mallet finger"
+},
+"icd": {
+"value": "M20.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q656199"
+},
+"itemLabel": {
+"value": "torsion dystonia"
+},
+"icd": {
+"value": "G24.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q658873"
+},
+"itemLabel": {
+"value": "radiation burn"
+},
+"icd": {
+"value": "L58"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q685200"
+},
+"itemLabel": {
+"value": "superior canal dehiscence"
+},
+"icd": {
+"value": "H83.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q688949"
+},
+"itemLabel": {
+"value": "fibromuscular dysplasia"
+},
+"icd": {
+"value": "I77.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q690210"
+},
+"itemLabel": {
+"value": "dysosmia"
+},
+"icd": {
+"value": "R43"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q693442"
+},
+"itemLabel": {
+"value": "subarachnoid hemorrhage"
+},
+"icd": {
+"value": "I60"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q693442"
+},
+"itemLabel": {
+"value": "subarachnoid hemorrhage"
+},
+"icd": {
+"value": "P10.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q693442"
+},
+"itemLabel": {
+"value": "subarachnoid hemorrhage"
+},
+"icd": {
+"value": "S06.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q695954"
+},
+"itemLabel": {
+"value": "psychogenic pain"
+},
+"icd": {
+"value": "F45.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q697117"
+},
+"itemLabel": {
+"value": "spinal disc herniation"
+},
+"icd": {
+"value": "M51.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q733616"
+},
+"itemLabel": {
+"value": "Erythema induratum"
+},
+"icd": {
+"value": "A18.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q734123"
+},
+"itemLabel": {
+"value": "asomatognosia"
+},
+"icd": {
+"value": "R41.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q736599"
+},
+"itemLabel": {
+"value": "aspermia"
+},
+"icd": {
+"value": "N46"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q736776"
+},
+"itemLabel": {
+"value": "tennis elbow"
+},
+"icd": {
+"value": "M77.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q737712"
+},
+"itemLabel": {
+"value": "asplenia"
+},
+"icd": {
+"value": "D73.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q738101"
+},
+"itemLabel": {
+"value": "Condyloma"
+},
+"icd": {
+"value": "A51.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q740731"
+},
+"itemLabel": {
+"value": "Jarisch-Herxheimer reaction"
+},
+"icd": {
+"value": "T78.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q748376"
+},
+"itemLabel": {
+"value": "phakomatosis"
+},
+"icd": {
+"value": "Q85"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q754031"
+},
+"itemLabel": {
+"value": "atelectasis"
+},
+"icd": {
+"value": "J98.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q786468"
+},
+"itemLabel": {
+"value": "frontal lobe disorder"
+},
+"icd": {
+"value": "F07"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q794072"
+},
+"itemLabel": {
+"value": "azotemia"
+},
+"icd": {
+"value": "R79.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q796150"
+},
+"itemLabel": {
+"value": "intertrigo"
+},
+"icd": {
+"value": "L30.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q797708"
+},
+"itemLabel": {
+"value": "Babinski\u2013Nageotte syndrome"
+},
+"icd": {
+"value": "G83.89"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q815296"
+},
+"itemLabel": {
+"value": "stress-related disorders"
+},
+"icd": {
+"value": "F43"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q816422"
+},
+"itemLabel": {
+"value": "dysmenorrhea"
+},
+"icd": {
+"value": "N94.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q816422"
+},
+"itemLabel": {
+"value": "dysmenorrhea"
+},
+"icd": {
+"value": "N94.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q816912"
+},
+"itemLabel": {
+"value": "Benedikt syndrome"
+},
+"icd": {
+"value": "G46.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q824292"
+},
+"itemLabel": {
+"value": "hyponatremia"
+},
+"icd": {
+"value": "E87.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q826918"
+},
+"itemLabel": {
+"value": "bone cyst"
+},
+"icd": {
+"value": "M85.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q826918"
+},
+"itemLabel": {
+"value": "bone cyst"
+},
+"icd": {
+"value": "M85.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q827017"
+},
+"itemLabel": {
+"value": "gait abnormality"
+},
+"icd": {
+"value": "R26"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q837054"
+},
+"itemLabel": {
+"value": "adenovirus infection"
+},
+"icd": {
+"value": "B97.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q838145"
+},
+"itemLabel": {
+"value": "leukoplakia"
+},
+"icd": {
+"value": "K13.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q838145"
+},
+"itemLabel": {
+"value": "leukoplakia"
+},
+"icd": {
+"value": "N48.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q838145"
+},
+"itemLabel": {
+"value": "leukoplakia"
+},
+"icd": {
+"value": "N88.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q838145"
+},
+"itemLabel": {
+"value": "leukoplakia"
+},
+"icd": {
+"value": "N89.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q848662"
+},
+"itemLabel": {
+"value": "ventricular fibrillation"
+},
+"icd": {
+"value": "I49.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q881811"
+},
+"itemLabel": {
+"value": "pemphigoid"
+},
+"icd": {
+"value": "L12"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q890167"
+},
+"itemLabel": {
+"value": "giant condyloma acuminatum"
+},
+"icd": {
+"value": "A63.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917069"
+},
+"itemLabel": {
+"value": "rhabdomyolysis"
+},
+"icd": {
+"value": "T79.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917069"
+},
+"itemLabel": {
+"value": "rhabdomyolysis"
+},
+"icd": {
+"value": "T79.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917069"
+},
+"itemLabel": {
+"value": "rhabdomyolysis"
+},
+"icd": {
+"value": "M62.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917620"
+},
+"itemLabel": {
+"value": "onychomycosis"
+},
+"icd": {
+"value": "B35.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q923164"
+},
+"itemLabel": {
+"value": "expressive aphasia"
+},
+"icd": {
+"value": "F80.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q923339"
+},
+"itemLabel": {
+"value": "osteophyte"
+},
+"icd": {
+"value": "M25.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q936382"
+},
+"itemLabel": {
+"value": "hypocalcaemia"
+},
+"icd": {
+"value": "E83.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2503223"
+},
+"itemLabel": {
+"value": "barotitis"
+},
+"icd": {
+"value": "T70.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2507454"
+},
+"itemLabel": {
+"value": "adrenal insufficiency"
+},
+"icd": {
+"value": "E27.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2507454"
+},
+"itemLabel": {
+"value": "adrenal insufficiency"
+},
+"icd": {
+"value": "E27.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2520684"
+},
+"itemLabel": {
+"value": "odontoma"
+},
+"icd": {
+"value": "D16"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2521341"
+},
+"itemLabel": {
+"value": "pitted keratolysis"
+},
+"icd": {
+"value": "L08.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2521341"
+},
+"itemLabel": {
+"value": "pitted keratolysis"
+},
+"icd": {
+"value": "L08.850"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2533616"
+},
+"itemLabel": {
+"value": "rhinophyma"
+},
+"icd": {
+"value": "L71.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2546232"
+},
+"itemLabel": {
+"value": "plagiocephaly"
+},
+"icd": {
+"value": "Q67.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2555537"
+},
+"itemLabel": {
+"value": "Lacunar amnesia"
+},
+"icd": {
+"value": "R41.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2558350"
+},
+"itemLabel": {
+"value": "cracked nipple"
+},
+"icd": {
+"value": "O92.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2581333"
+},
+"itemLabel": {
+"value": "post-concussion syndrome"
+},
+"icd": {
+"value": "F07.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2601372"
+},
+"itemLabel": {
+"value": "Youssef's syndrome"
+},
+"icd": {
+"value": "N82.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2622199"
+},
+"itemLabel": {
+"value": "upper respiratory tract infection"
+},
+"icd": {
+"value": "J06.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2625993"
+},
+"itemLabel": {
+"value": "Latrodectism"
+},
+"icd": {
+"value": "T63.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2632078"
+},
+"itemLabel": {
+"value": "proctalgia fugax"
+},
+"icd": {
+"value": "K59.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2633143"
+},
+"itemLabel": {
+"value": "abnormal uterine bleeding"
+},
+"icd": {
+"value": "N93.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2681162"
+},
+"itemLabel": {
+"value": "eye injury"
+},
+"icd": {
+"value": "S05"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2774221"
+},
+"itemLabel": {
+"value": "lymph node metastasis"
+},
+"icd": {
+"value": "C77"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2822642"
+},
+"itemLabel": {
+"value": "acarophobia"
+},
+"icd": {
+"value": "F40.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2853082"
+},
+"itemLabel": {
+"value": "anthropozoonosis"
+},
+"icd": {
+"value": "A28.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2855814"
+},
+"itemLabel": {
+"value": "simple-type schizophrenia"
+},
+"icd": {
+"value": "F20.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2856379"
+},
+"itemLabel": {
+"value": "kyphoscoliosis"
+},
+"icd": {
+"value": "M41"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2856379"
+},
+"itemLabel": {
+"value": "kyphoscoliosis"
+},
+"icd": {
+"value": "Q67.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2857924"
+},
+"itemLabel": {
+"value": "aneurysm of hepatic artery"
+},
+"icd": {
+"value": "I72.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2915477"
+},
+"itemLabel": {
+"value": "folate deficiency"
+},
+"icd": {
+"value": "D52"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2915477"
+},
+"itemLabel": {
+"value": "folate deficiency"
+},
+"icd": {
+"value": "E53.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2916477"
+},
+"itemLabel": {
+"value": "complications of pregnancy"
+},
+"icd": {
+"value": "O26.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2923350"
+},
+"itemLabel": {
+"value": "brachymetatarsia"
+},
+"icd": {
+"value": "Q72.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2923350"
+},
+"itemLabel": {
+"value": "brachymetatarsia"
+},
+"icd": {
+"value": "M21.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2933021"
+},
+"itemLabel": {
+"value": "health effects of caffeine"
+},
+"icd": {
+"value": "F15"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2933021"
+},
+"itemLabel": {
+"value": "health effects of caffeine"
+},
+"icd": {
+"value": "F15.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2937283"
+},
+"itemLabel": {
+"value": "Capillaritis"
+},
+"icd": {
+"value": "I78.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2937283"
+},
+"itemLabel": {
+"value": "Capillaritis"
+},
+"icd": {
+"value": "L95.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2946952"
+},
+"itemLabel": {
+"value": "cervical osteoarthritis"
+},
+"icd": {
+"value": "M19"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2946952"
+},
+"itemLabel": {
+"value": "cervical osteoarthritis"
+},
+"icd": {
+"value": "M47.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2964437"
+},
+"itemLabel": {
+"value": "Conradi\u2013H\u00fcnermann syndrome"
+},
+"icd": {
+"value": "Q77.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2966706"
+},
+"itemLabel": {
+"value": "chromhidrosis"
+},
+"icd": {
+"value": "L75.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3005579"
+},
+"itemLabel": {
+"value": "femoral neuralgia"
+},
+"icd": {
+"value": "M54.16"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3009535"
+},
+"itemLabel": {
+"value": "cytolytic hepatitis"
+},
+"icd": {
+"value": "K72.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3020720"
+},
+"itemLabel": {
+"value": "total anomalous pulmonary venous connection"
+},
+"icd": {
+"value": "Q26.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3025883"
+},
+"itemLabel": {
+"value": "type 2 diabetes"
+},
+"icd": {
+"value": "E11"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3042166"
+},
+"itemLabel": {
+"value": "bullous emphysema"
+},
+"icd": {
+"value": "J43.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3043345"
+},
+"itemLabel": {
+"value": "paranoid psychosis"
+},
+"icd": {
+"value": "F22.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3043345"
+},
+"itemLabel": {
+"value": "paranoid psychosis"
+},
+"icd": {
+"value": "F23.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3046374"
+},
+"itemLabel": {
+"value": "zygomycosis"
+},
+"icd": {
+"value": "B46"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3047124"
+},
+"itemLabel": {
+"value": "ectopic testis"
+},
+"icd": {
+"value": "Q53.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3073060"
+},
+"itemLabel": {
+"value": "lacrimal fistula"
+},
+"icd": {
+"value": "H04.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3074499"
+},
+"itemLabel": {
+"value": "fluoride toxicity"
+},
+"icd": {
+"value": "T59.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3108587"
+},
+"itemLabel": {
+"value": "pigmentary glaucoma"
+},
+"icd": {
+"value": "H40.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3128789"
+},
+"itemLabel": {
+"value": "spontaneous bacterial peritonitis"
+},
+"icd": {
+"value": "K65.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3134276"
+},
+"itemLabel": {
+"value": "femoral hernia"
+},
+"icd": {
+"value": "K41"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3143800"
+},
+"itemLabel": {
+"value": "water retention"
+},
+"icd": {
+"value": "R60.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3144201"
+},
+"itemLabel": {
+"value": "excessive daytime sleepiness"
+},
+"icd": {
+"value": "F51.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3144201"
+},
+"itemLabel": {
+"value": "excessive daytime sleepiness"
+},
+"icd": {
+"value": "G47.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3145111"
+},
+"itemLabel": {
+"value": "heterophoria"
+},
+"icd": {
+"value": "H50.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3148841"
+},
+"itemLabel": {
+"value": "meconium ileus"
+},
+"icd": {
+"value": "P75"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3148841"
+},
+"itemLabel": {
+"value": "meconium ileus"
+},
+"icd": {
+"value": "E84.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3150711"
+},
+"itemLabel": {
+"value": "urinary tract infection during pregnancy"
+},
+"icd": {
+"value": "O23.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3153686"
+},
+"itemLabel": {
+"value": "toluene toxicity"
+},
+"icd": {
+"value": "T52.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3155580"
+},
+"itemLabel": {
+"value": "isom\u00e9rism"
+},
+"icd": {
+"value": "Q87.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3208285"
+},
+"itemLabel": {
+"value": "post-schizophrenic depression"
+},
+"icd": {
+"value": "F20.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3208822"
+},
+"itemLabel": {
+"value": "undifferentiated schizophrenia"
+},
+"icd": {
+"value": "F20.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3208830"
+},
+"itemLabel": {
+"value": "residual schizophrenia"
+},
+"icd": {
+"value": "F20.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3241451"
+},
+"itemLabel": {
+"value": "childhood obesity"
+},
+"icd": {
+"value": "E66"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3281285"
+},
+"itemLabel": {
+"value": "Niemann\u2013Pick disease, SMPD1-associated"
+},
+"icd": {
+"value": "E75.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3281296"
+},
+"itemLabel": {
+"value": "Schamberg disease"
+},
+"icd": {
+"value": "L81.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3281910"
+},
+"itemLabel": {
+"value": "small intestine congenital defect"
+},
+"icd": {
+"value": "Q43.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3288116"
+},
+"itemLabel": {
+"value": "visceral larva migrans"
+},
+"icd": {
+"value": "B83.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3288122"
+},
+"itemLabel": {
+"value": "pervasive developmental disorder not otherwise specified"
+},
+"icd": {
+"value": "F84.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3288122"
+},
+"itemLabel": {
+"value": "pervasive developmental disorder not otherwise specified"
+},
+"icd": {
+"value": "F84.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3335661"
+},
+"itemLabel": {
+"value": "dyssegmental dysplasia"
+},
+"icd": {
+"value": "Q77.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3338677"
+},
+"itemLabel": {
+"value": "familial amyloid neuropathy"
+},
+"icd": {
+"value": "E85.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3348621"
+},
+"itemLabel": {
+"value": "chronic total occlusion  of coronary artery"
+},
+"icd": {
+"value": "I25.82"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3377653"
+},
+"itemLabel": {
+"value": "scapular fracture"
+},
+"icd": {
+"value": "S42.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3399863"
+},
+"itemLabel": {
+"value": "postterm pregnancy"
+},
+"icd": {
+"value": "O48"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3399863"
+},
+"itemLabel": {
+"value": "postterm pregnancy"
+},
+"icd": {
+"value": "P08.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3408668"
+},
+"itemLabel": {
+"value": "prurigo"
+},
+"icd": {
+"value": "L28.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3408668"
+},
+"itemLabel": {
+"value": "prurigo"
+},
+"icd": {
+"value": "L28.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3410750"
+},
+"itemLabel": {
+"value": "pulicosis"
+},
+"icd": {
+"value": "W57"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3412000"
+},
+"itemLabel": {
+"value": "perisplenitis"
+},
+"icd": {
+"value": "D73.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3435504"
+},
+"itemLabel": {
+"value": "AIDS dementia complex"
+},
+"icd": {
+"value": "B22.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3435504"
+},
+"itemLabel": {
+"value": "AIDS dementia complex"
+},
+"icd": {
+"value": "F02.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3445377"
+},
+"itemLabel": {
+"value": "regressive autism"
+},
+"icd": {
+"value": "F84.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3493588"
+},
+"itemLabel": {
+"value": "spirochetal diseases"
+},
+"icd": {
+"value": "A69.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3500973"
+},
+"itemLabel": {
+"value": "lipoatrophy"
+},
+"icd": {
+"value": "E88.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3508735"
+},
+"itemLabel": {
+"value": "Bare lymphocyte syndrome"
+},
+"icd": {
+"value": "D81.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3508749"
+},
+"itemLabel": {
+"value": "toxic effect of organic solvents"
+},
+"icd": {
+"value": "T52"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3518022"
+},
+"itemLabel": {
+"value": "rotator cuff tear"
+},
+"icd": {
+"value": "M75.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3518022"
+},
+"itemLabel": {
+"value": "rotator cuff tear"
+},
+"icd": {
+"value": "S46.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3543799"
+},
+"itemLabel": {
+"value": "nipple discharge"
+},
+"icd": {
+"value": "N64.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3604584"
+},
+"itemLabel": {
+"value": "acne keloidalis nuchae"
+},
+"icd": {
+"value": "L73.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3617336"
+},
+"itemLabel": {
+"value": "stable angina"
+},
+"icd": {
+"value": "I20.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3629026"
+},
+"itemLabel": {
+"value": "ear canal atresia"
+},
+"icd": {
+"value": "Q16.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3740609"
+},
+"itemLabel": {
+"value": "seasonal allergic rhinitis"
+},
+"icd": {
+"value": "J30.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3740798"
+},
+"itemLabel": {
+"value": "rectovaginal fistula"
+},
+"icd": {
+"value": "N82.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3740798"
+},
+"itemLabel": {
+"value": "rectovaginal fistula"
+},
+"icd": {
+"value": "Q52.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3774229"
+},
+"itemLabel": {
+"value": "Transient acantholytic dermatosis"
+},
+"icd": {
+"value": "L11.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3792460"
+},
+"itemLabel": {
+"value": "Subdural hygroma"
+},
+"icd": {
+"value": "D18.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3854686"
+},
+"itemLabel": {
+"value": "staphylococcal meningitis"
+},
+"icd": {
+"value": "G00.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3908490"
+},
+"itemLabel": {
+"value": "hepatic porphyria"
+},
+"icd": {
+"value": "E80"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3961649"
+},
+"itemLabel": {
+"value": "Meconium plug syndrome"
+},
+"icd": {
+"value": "P76.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3961701"
+},
+"itemLabel": {
+"value": "gyromitrin syndrome"
+},
+"icd": {
+"value": "T62.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3993706"
+},
+"itemLabel": {
+"value": "congenital torticollis"
+},
+"icd": {
+"value": "Q68.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4045988"
+},
+"itemLabel": {
+"value": "infestation by Ornithonyssus"
+},
+"icd": {
+"value": "B88.0(ILDSB88.060)"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4059313"
+},
+"itemLabel": {
+"value": "acanthocheilonemiasis"
+},
+"icd": {
+"value": "B74.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4086828"
+},
+"itemLabel": {
+"value": "binasal hemianopsia"
+},
+"icd": {
+"value": "H53.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4097126"
+},
+"itemLabel": {
+"value": "Brugia malayi filariasis"
+},
+"icd": {
+"value": "B74.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4097126"
+},
+"itemLabel": {
+"value": "Brugia malayi filariasis"
+},
+"icd": {
+"value": "B74.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4132712"
+},
+"itemLabel": {
+"value": "hallucinosis"
+},
+"icd": {
+"value": "F10.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4132712"
+},
+"itemLabel": {
+"value": "hallucinosis"
+},
+"icd": {
+"value": "F28"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4132712"
+},
+"itemLabel": {
+"value": "hallucinosis"
+},
+"icd": {
+"value": "F06.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4135134"
+},
+"itemLabel": {
+"value": "haematomyelia"
+},
+"icd": {
+"value": "G95.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4138762"
+},
+"itemLabel": {
+"value": "vitamin D deficiency"
+},
+"icd": {
+"value": "E55"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4138763"
+},
+"itemLabel": {
+"value": "thiamine deficiency"
+},
+"icd": {
+"value": "E51"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4159002"
+},
+"itemLabel": {
+"value": "Dermatophagoides allergy"
+},
+"icd": {
+"value": "B88.088.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4162341"
+},
+"itemLabel": {
+"value": "delusional dysmorphophobia"
+},
+"icd": {
+"value": "F22.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4198677"
+},
+"itemLabel": {
+"value": "complications of diabetes mellitus"
+},
+"icd": {
+"value": "E14"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4200416"
+},
+"itemLabel": {
+"value": "emotionally unstable personality disorder, impulsive type"
+},
+"icd": {
+"value": "F60.30"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4222640"
+},
+"itemLabel": {
+"value": "gastrointestinal myiasis"
+},
+"icd": {
+"value": "B87.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4253356"
+},
+"itemLabel": {
+"value": "Milk stasis"
+},
+"icd": {
+"value": "O92.792.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4338646"
+},
+"itemLabel": {
+"value": "osteochondropathy"
+},
+"icd": {
+"value": "M93.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4344990"
+},
+"itemLabel": {
+"value": "malignant immunoproliferative disease"
+},
+"icd": {
+"value": "C88"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4346962"
+},
+"itemLabel": {
+"value": "pathological intoxication"
+},
+"icd": {
+"value": "F10.07"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4350506"
+},
+"itemLabel": {
+"value": "finger fracture"
+},
+"icd": {
+"value": "S62.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4351777"
+},
+"itemLabel": {
+"value": "Hereditary persistence of fetal hemoglobin"
+},
+"icd": {
+"value": "D56.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4373155"
+},
+"itemLabel": {
+"value": "porocephaliasis"
+},
+"icd": {
+"value": "B88.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4420129"
+},
+"itemLabel": {
+"value": "Mauriac syndrome"
+},
+"icd": {
+"value": "E34.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4454701"
+},
+"itemLabel": {
+"value": "Taeniasis saginata"
+},
+"icd": {
+"value": "B68.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4497153"
+},
+"itemLabel": {
+"value": "Helicobacter pylori infectious disease"
+},
+"icd": {
+"value": "B98.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4501726"
+},
+"itemLabel": {
+"value": "chronic tonsillitis"
+},
+"icd": {
+"value": "J35.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4523719"
+},
+"itemLabel": {
+"value": "schizophrenia-like disorder"
+},
+"icd": {
+"value": "F06.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4531712"
+},
+"itemLabel": {
+"value": "emotionally unstable personality disorder"
+},
+"icd": {
+"value": "F60.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4665123"
+},
+"itemLabel": {
+"value": "abdominal compartment syndrome"
+},
+"icd": {
+"value": "M79.A3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4674430"
+},
+"itemLabel": {
+"value": "Acne miliaris necrotica"
+},
+"icd": {
+"value": "L70.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4699003"
+},
+"itemLabel": {
+"value": "airsickness"
+},
+"icd": {
+"value": "T75.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4740761"
+},
+"itemLabel": {
+"value": "Amazia"
+},
+"icd": {
+"value": "Q83.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4797639"
+},
+"itemLabel": {
+"value": "arthritis mutilans"
+},
+"icd": {
+"value": "M07.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4826986"
+},
+"itemLabel": {
+"value": "Autosensitization dermatitis"
+},
+"icd": {
+"value": "L30.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4828020"
+},
+"itemLabel": {
+"value": "Avellis syndrome"
+},
+"icd": {
+"value": "G46.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4830470"
+},
+"itemLabel": {
+"value": "axillary nerve palsy"
+},
+"icd": {
+"value": "S44.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4887972"
+},
+"itemLabel": {
+"value": "benign paroxysmal vertigo of childhood"
+},
+"icd": {
+"value": "H81.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4907660"
+},
+"itemLabel": {
+"value": "bile acid malabsorption"
+},
+"icd": {
+"value": "K90.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4927306"
+},
+"itemLabel": {
+"value": "Blocq's disease"
+},
+"icd": {
+"value": "F44.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4982380"
+},
+"itemLabel": {
+"value": "Buccal bifurcation cyst"
+},
+"icd": {
+"value": "K09.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5031732"
+},
+"itemLabel": {
+"value": "Candidal intertrigo"
+},
+"icd": {
+"value": "B37.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5073466"
+},
+"itemLabel": {
+"value": "squamous cell thyroid carcinoma"
+},
+"icd": {
+"value": "C73"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5090456"
+},
+"itemLabel": {
+"value": "chemical eye injury"
+},
+"icd": {
+"value": "T26.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5142470"
+},
+"itemLabel": {
+"value": "Raynaud syndrome"
+},
+"icd": {
+"value": "I73.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5159188"
+},
+"itemLabel": {
+"value": "Condensing osteitis"
+},
+"icd": {
+"value": "M85.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5160447"
+},
+"itemLabel": {
+"value": "congenital melanocytic nevus"
+},
+"icd": {
+"value": "Q82.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5166383"
+},
+"itemLabel": {
+"value": "convergence insufficiency"
+},
+"icd": {
+"value": "H51.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5171111"
+},
+"itemLabel": {
+"value": "corneal perforation"
+},
+"icd": {
+"value": "S05.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5178867"
+},
+"itemLabel": {
+"value": "Couvelaire uterus"
+},
+"icd": {
+"value": "O45.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5185088"
+},
+"itemLabel": {
+"value": "cricopharyngeal spasm"
+},
+"icd": {
+"value": "K22.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5191403"
+},
+"itemLabel": {
+"value": "crystal arthropathy"
+},
+"icd": {
+"value": "M10"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5191403"
+},
+"itemLabel": {
+"value": "crystal arthropathy"
+},
+"icd": {
+"value": "M11"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5201216"
+},
+"itemLabel": {
+"value": "cysticercosis cutis"
+},
+"icd": {
+"value": "B69.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5360758"
+},
+"itemLabel": {
+"value": "micromastia"
+},
+"icd": {
+"value": "Q83.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5419531"
+},
+"itemLabel": {
+"value": "Excess ovarian androgen release syndrome"
+},
+"icd": {
+"value": "E28.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5422284"
+},
+"itemLabel": {
+"value": "extravasation of urine"
+},
+"icd": {
+"value": "R39.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5437988"
+},
+"itemLabel": {
+"value": "Fatty-acid metabolism disorder"
+},
+"icd": {
+"value": "E71.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5454124"
+},
+"itemLabel": {
+"value": "first arch syndrome"
+},
+"icd": {
+"value": "Q87.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5532491"
+},
+"itemLabel": {
+"value": "Generalized lymphadenopathy"
+},
+"icd": {
+"value": "R59.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5582043"
+},
+"itemLabel": {
+"value": "Gonococcemia"
+},
+"icd": {
+"value": "A54.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5643617"
+},
+"itemLabel": {
+"value": "haltlose personality disorder"
+},
+"icd": {
+"value": "F60.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5898279"
+},
+"itemLabel": {
+"value": "hyperphenylalaninemia"
+},
+"icd": {
+"value": "E70.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5988903"
+},
+"itemLabel": {
+"value": "Idiopathic pure sudomotor failure"
+},
+"icd": {
+"value": "L74.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6057394"
+},
+"itemLabel": {
+"value": "Intervertebral disc disorder"
+},
+"icd": {
+"value": "M51"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6057394"
+},
+"itemLabel": {
+"value": "Intervertebral disc disorder"
+},
+"icd": {
+"value": "M50"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6060418"
+},
+"itemLabel": {
+"value": "Inverse psoriasis"
+},
+"icd": {
+"value": "L40.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6279182"
+},
+"itemLabel": {
+"value": "seizure"
+},
+"icd": {
+"value": "P90"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6279182"
+},
+"itemLabel": {
+"value": "seizure"
+},
+"icd": {
+"value": "G40"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6279182"
+},
+"itemLabel": {
+"value": "seizure"
+},
+"icd": {
+"value": "R56"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6469117"
+},
+"itemLabel": {
+"value": "lacunar stroke"
+},
+"icd": {
+"value": "I63.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6523346"
+},
+"itemLabel": {
+"value": "Lentigo maligna melanoma"
+},
+"icd": {
+"value": "C43"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6543217"
+},
+"itemLabel": {
+"value": "lichen striatus"
+},
+"icd": {
+"value": "L44.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6743514"
+},
+"itemLabel": {
+"value": "malignant pleural effusion"
+},
+"icd": {
+"value": "C78.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6883955"
+},
+"itemLabel": {
+"value": "mixed anxiety-depressive disorder"
+},
+"icd": {
+"value": "F41.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6896359"
+},
+"itemLabel": {
+"value": "Mollaret's meningitis"
+},
+"icd": {
+"value": "G03.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6931143"
+},
+"itemLabel": {
+"value": "mucinous cystadenoma"
+},
+"icd": {
+"value": "C56.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7077142"
+},
+"itemLabel": {
+"value": "ocular neurosis"
+},
+"icd": {
+"value": "F45.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7135955"
+},
+"itemLabel": {
+"value": "parasitic pneumonia"
+},
+"icd": {
+"value": "J17.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170403"
+},
+"itemLabel": {
+"value": "persistent aura without infarction"
+},
+"icd": {
+"value": "G43.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170405"
+},
+"itemLabel": {
+"value": "persistent cloaca"
+},
+"icd": {
+"value": "Q43.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170418"
+},
+"itemLabel": {
+"value": "persistent pupillary membrane"
+},
+"icd": {
+"value": "H21.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7202556"
+},
+"itemLabel": {
+"value": "Platybasia"
+},
+"icd": {
+"value": "Q75.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7234207"
+},
+"itemLabel": {
+"value": "posterior ischemic optic neuropathy"
+},
+"icd": {
+"value": "H47.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7234232"
+},
+"itemLabel": {
+"value": "posterior reversible encephalopathy syndrome"
+},
+"icd": {
+"value": "I67.83"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7240236"
+},
+"itemLabel": {
+"value": "premature atrial contraction"
+},
+"icd": {
+"value": "I49.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7255172"
+},
+"itemLabel": {
+"value": "pseudoneurotic schizophrenia"
+},
+"icd": {
+"value": "F21.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7256456"
+},
+"itemLabel": {
+"value": "psychoorganic syndrome"
+},
+"icd": {
+"value": "F07.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7259546"
+},
+"itemLabel": {
+"value": "pulmonary injury"
+},
+"icd": {
+"value": "S27.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7263138"
+},
+"itemLabel": {
+"value": "pyogenic liver abscess"
+},
+"icd": {
+"value": "K75.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7356544"
+},
+"itemLabel": {
+"value": "tapeworm infection"
+},
+"icd": {
+"value": "B71"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7356544"
+},
+"itemLabel": {
+"value": "tapeworm infection"
+},
+"icd": {
+"value": "B67"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7604533"
+},
+"itemLabel": {
+"value": "status migrainosus"
+},
+"icd": {
+"value": "G43.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7607891"
+},
+"itemLabel": {
+"value": "stenosing tenosynovitis"
+},
+"icd": {
+"value": "M65.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7607891"
+},
+"itemLabel": {
+"value": "stenosing tenosynovitis"
+},
+"icd": {
+"value": "M65.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7630991"
+},
+"itemLabel": {
+"value": "subcutaneous fat necrosis of the newborn"
+},
+"icd": {
+"value": "P83.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7834208"
+},
+"itemLabel": {
+"value": "transfusion hemosiderosis"
+},
+"icd": {
+"value": "T80.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7835825"
+},
+"itemLabel": {
+"value": "Traumatic bone cyst"
+},
+"icd": {
+"value": "K09.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7840658"
+},
+"itemLabel": {
+"value": "trichilemmoma"
+},
+"icd": {
+"value": "D23"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7900855"
+},
+"itemLabel": {
+"value": "urogenital neoplasm"
+},
+"icd": {
+"value": "D24"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7900855"
+},
+"itemLabel": {
+"value": "urogenital neoplasm"
+},
+"icd": {
+"value": "C50"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7900855"
+},
+"itemLabel": {
+"value": "urogenital neoplasm"
+},
+"icd": {
+"value": "C68"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7900855"
+},
+"itemLabel": {
+"value": "urogenital neoplasm"
+},
+"icd": {
+"value": "D30.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q8041552"
+},
+"itemLabel": {
+"value": "X-linked congenital stationary night blindness"
+},
+"icd": {
+"value": "H53.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q9334248"
+},
+"itemLabel": {
+"value": "cenesthopathic schizophrenia"
+},
+"icd": {
+"value": "F20.8xx2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q9385429"
+},
+"itemLabel": {
+"value": "overactive disorder associated with mental retardation and stereotyped movements"
+},
+"icd": {
+"value": "F84.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q9386039"
+},
+"itemLabel": {
+"value": "perinatal infectious disease"
+},
+"icd": {
+"value": "P35-P39"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q10889918"
+},
+"itemLabel": {
+"value": "threatened abortion"
+},
+"icd": {
+"value": "O20.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q11793793"
+},
+"itemLabel": {
+"value": "multiple primary neoplasms"
+},
+"icd": {
+"value": "C97"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q11794042"
+},
+"itemLabel": {
+"value": "New daily persistent headache"
+},
+"icd": {
+"value": "G44.52"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q11829288"
+},
+"itemLabel": {
+"value": "chronic pharyngitis"
+},
+"icd": {
+"value": "J31.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q12021157"
+},
+"itemLabel": {
+"value": "hyperglobulinemia"
+},
+"icd": {
+"value": "R77.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q12775774"
+},
+"itemLabel": {
+"value": "salmonella sepsis"
+},
+"icd": {
+"value": "A02.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q13121526"
+},
+"itemLabel": {
+"value": "colic"
+},
+"icd": {
+"value": "R10.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q13257137"
+},
+"itemLabel": {
+"value": "lentigo maligna"
+},
+"icd": {
+"value": "C44"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q15218681"
+},
+"itemLabel": {
+"value": "seasickness"
+},
+"icd": {
+"value": "T75.31"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q15731388"
+},
+"itemLabel": {
+"value": "high-grade prostatic intraepithelial neoplasia"
+},
+"icd": {
+"value": "D07.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q16934007"
+},
+"itemLabel": {
+"value": "Locked twins"
+},
+"icd": {
+"value": "O66.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q16999817"
+},
+"itemLabel": {
+"value": "tight hymenal ring"
+},
+"icd": {
+"value": "N89.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17002910"
+},
+"itemLabel": {
+"value": "ABO hemolytic disease of the newborn"
+},
+"icd": {
+"value": "P55.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17012451"
+},
+"itemLabel": {
+"value": "mild androgen insensitivity syndrome"
+},
+"icd": {
+"value": "E34.50"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17028415"
+},
+"itemLabel": {
+"value": "hyperkinetic disorder"
+},
+"icd": {
+"value": "F90"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17028415"
+},
+"itemLabel": {
+"value": "hyperkinetic disorder"
+},
+"icd": {
+"value": "F90.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17028415"
+},
+"itemLabel": {
+"value": "hyperkinetic disorder"
+},
+"icd": {
+"value": "F90.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17028415"
+},
+"itemLabel": {
+"value": "hyperkinetic disorder"
+},
+"icd": {
+"value": "F90.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17118587"
+},
+"itemLabel": {
+"value": "Minor's disease"
+},
+"icd": {
+"value": "G95.19"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17122103"
+},
+"itemLabel": {
+"value": "Achor-Smith syndrom"
+},
+"icd": {
+"value": "E87.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17143593"
+},
+"itemLabel": {
+"value": "neonatal hypoglycemia"
+},
+"icd": {
+"value": "P70.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17148651"
+},
+"itemLabel": {
+"value": "erythema annulare centrifugum"
+},
+"icd": {
+"value": "L53.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17151226"
+},
+"itemLabel": {
+"value": "Neonatal bowel obstruction"
+},
+"icd": {
+"value": "P76"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18395602"
+},
+"itemLabel": {
+"value": "Vitreous touch syndrome"
+},
+"icd": {
+"value": "H59.01"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1783300"
+},
+"itemLabel": {
+"value": "contrast-induced nephropathy"
+},
+"icd": {
+"value": "N14.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1869874"
+},
+"itemLabel": {
+"value": "insomnia"
+},
+"icd": {
+"value": "F51.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1901516"
+},
+"itemLabel": {
+"value": "retrognathism"
+},
+"icd": {
+"value": "K07.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1934449"
+},
+"itemLabel": {
+"value": "Milium"
+},
+"icd": {
+"value": "L72.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1948740"
+},
+"itemLabel": {
+"value": "Morton's neuroma"
+},
+"icd": {
+"value": "G57.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1970295"
+},
+"itemLabel": {
+"value": "oligomenorrhea"
+},
+"icd": {
+"value": "N91.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1974371"
+},
+"itemLabel": {
+"value": "neurological neglect syndrome"
+},
+"icd": {
+"value": "R29.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1985123"
+},
+"itemLabel": {
+"value": "Nonossifying fibroma"
+},
+"icd": {
+"value": "M89.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1996053"
+},
+"itemLabel": {
+"value": "chronic pancreatitis"
+},
+"icd": {
+"value": "K86.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1996053"
+},
+"itemLabel": {
+"value": "chronic pancreatitis"
+},
+"icd": {
+"value": "K86.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2003151"
+},
+"itemLabel": {
+"value": "livedo reticularis"
+},
+"icd": {
+"value": "R23.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2025687"
+},
+"itemLabel": {
+"value": "iron overload"
+},
+"icd": {
+"value": "R79.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2029906"
+},
+"itemLabel": {
+"value": "Paraproctitis"
+},
+"icd": {
+"value": "K61"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2060353"
+},
+"itemLabel": {
+"value": "Bulbar palsy"
+},
+"icd": {
+"value": "G12.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2076966"
+},
+"itemLabel": {
+"value": "cytomegaloviral disease"
+},
+"icd": {
+"value": "B25"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2096745"
+},
+"itemLabel": {
+"value": "hereditary angioedema"
+},
+"icd": {
+"value": "D84.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2103933"
+},
+"itemLabel": {
+"value": "REM sleep behavior disorder"
+},
+"icd": {
+"value": "G47.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2141001"
+},
+"itemLabel": {
+"value": "chilblains"
+},
+"icd": {
+"value": "T69.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2161683"
+},
+"itemLabel": {
+"value": "erythema ab igne"
+},
+"icd": {
+"value": "L59.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2213687"
+},
+"itemLabel": {
+"value": "sacroiliitis"
+},
+"icd": {
+"value": "M46.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2246688"
+},
+"itemLabel": {
+"value": "pseudoporphyria"
+},
+"icd": {
+"value": "E80.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2248460"
+},
+"itemLabel": {
+"value": "shock kidney"
+},
+"icd": {
+"value": "N17.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2248721"
+},
+"itemLabel": {
+"value": "postviral fatigue syndrome"
+},
+"icd": {
+"value": "G93.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2258219"
+},
+"itemLabel": {
+"value": "abuse of medicaments"
+},
+"icd": {
+"value": "F55"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2270671"
+},
+"itemLabel": {
+"value": "intestinal capillariasis"
+},
+"icd": {
+"value": "B81.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2319892"
+},
+"itemLabel": {
+"value": "chronic lower respiratory diseases"
+},
+"icd": {
+"value": "J40-J47"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2323502"
+},
+"itemLabel": {
+"value": "variant Creutzfeldt\u2013Jakob disease"
+},
+"icd": {
+"value": "A81.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2323502"
+},
+"itemLabel": {
+"value": "variant Creutzfeldt\u2013Jakob disease"
+},
+"icd": {
+"value": "F02.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2357690"
+},
+"itemLabel": {
+"value": "postencephalitic syndrome"
+},
+"icd": {
+"value": "F07.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2373700"
+},
+"itemLabel": {
+"value": "clostridial necrotizing enteritis"
+},
+"icd": {
+"value": "A05.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2438516"
+},
+"itemLabel": {
+"value": "reactive airway disease"
+},
+"icd": {
+"value": "J45.909"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2466106"
+},
+"itemLabel": {
+"value": "reticular erythematous mucinosis"
+},
+"icd": {
+"value": "L98.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2496447"
+},
+"itemLabel": {
+"value": "obstetrical hemorrhage"
+},
+"icd": {
+"value": "O72"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2496447"
+},
+"itemLabel": {
+"value": "obstetrical hemorrhage"
+},
+"icd": {
+"value": "O46"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q54931797"
+},
+"itemLabel": {
+"value": "mouth abnormality"
+},
+"icd": {
+"value": "Q38.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q54943948"
+},
+"itemLabel": {
+"value": "malunited fracture"
+},
+"icd": {
+"value": "M84.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q54945665"
+},
+"itemLabel": {
+"value": "stomatognathic system abnormality"
+},
+"icd": {
+"value": "Q38"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q54973841"
+},
+"itemLabel": {
+"value": "incomplete abortion"
+},
+"icd": {
+"value": "O06.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q55083281"
+},
+"itemLabel": {
+"value": "multiple fracture"
+},
+"icd": {
+"value": "T02"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q55136018"
+},
+"itemLabel": {
+"value": "perennial allergic rhinitis"
+},
+"icd": {
+"value": "J30.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q55762558"
+},
+"itemLabel": {
+"value": "hypothyroidism, congenital, nongoitrous"
+},
+"icd": {
+"value": "E03.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q56277527"
+},
+"itemLabel": {
+"value": "PSIS"
+},
+"icd": {
+"value": "E23.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q57157864"
+},
+"itemLabel": {
+"value": "early pregnancy bleeding"
+},
+"icd": {
+"value": "O20"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q58833963"
+},
+"itemLabel": {
+"value": "respiratory tract neoplasm"
+},
+"icd": {
+"value": "D38.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q59484501"
+},
+"itemLabel": {
+"value": "anemia in pregnancy"
+},
+"icd": {
+"value": "O99.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q62019625"
+},
+"itemLabel": {
+"value": "chronic hepatitis"
+},
+"icd": {
+"value": "K73.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q65053368"
+},
+"itemLabel": {
+"value": "Keratosis obturans"
+},
+"icd": {
+"value": "H60.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q67841409"
+},
+"itemLabel": {
+"value": "headache disorder"
+},
+"icd": {
+"value": "G44"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q82684153"
+},
+"itemLabel": {
+"value": "Megavitamin-B6 syndrome"
+},
+"icd": {
+"value": "E67.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q93346177"
+},
+"itemLabel": {
+"value": "steroid myopathy"
+},
+"icd": {
+"value": "G72.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18553201"
+},
+"itemLabel": {
+"value": "pestis minor"
+},
+"icd": {
+"value": "A20.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18652325"
+},
+"itemLabel": {
+"value": "Furuncle of vulva"
+},
+"icd": {
+"value": "N76.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18921119"
+},
+"itemLabel": {
+"value": "skin neoplasm"
+},
+"icd": {
+"value": "D48.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18966343"
+},
+"itemLabel": {
+"value": "latent schizophrenia"
+},
+"icd": {
+"value": "F21.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18966903"
+},
+"itemLabel": {
+"value": "manic episode"
+},
+"icd": {
+"value": "F30.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18966903"
+},
+"itemLabel": {
+"value": "manic episode"
+},
+"icd": {
+"value": "F30.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18967342"
+},
+"itemLabel": {
+"value": "endemic African Kaposi's sarcoma"
+},
+"icd": {
+"value": "C46.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18967417"
+},
+"itemLabel": {
+"value": "pulmonary cryptococcosis"
+},
+"icd": {
+"value": "B45.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18968218"
+},
+"itemLabel": {
+"value": "perinatal disease"
+},
+"icd": {
+"value": "P00-P96"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18971615"
+},
+"itemLabel": {
+"value": "El Tor cholera"
+},
+"icd": {
+"value": "A00.1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q19772377"
+},
+"itemLabel": {
+"value": "non-celiac gluten sensitivity"
+},
+"icd": {
+"value": "K90.41"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q19972185"
+},
+"itemLabel": {
+"value": "tubo-ovarian abscess"
+},
+"icd": {
+"value": "N70"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q20825941"
+},
+"itemLabel": {
+"value": "hemarthrosis"
+},
+"icd": {
+"value": "M25.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q21109048"
+},
+"itemLabel": {
+"value": "acute hemorrhagic cystitis"
+},
+"icd": {
+"value": "N30.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q21129548"
+},
+"itemLabel": {
+"value": "myocardial degeneration"
+},
+"icd": {
+"value": "I51.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q21652028"
+},
+"itemLabel": {
+"value": "radiation sickness"
+},
+"icd": {
+"value": "T66"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q22907909"
+},
+"itemLabel": {
+"value": "premature atrioventricular junctional contraction"
+},
+"icd": {
+"value": "I49.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q23451815"
+},
+"itemLabel": {
+"value": "Reiter disease"
+},
+"icd": {
+"value": "M02.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q23808336"
+},
+"itemLabel": {
+"value": "fungal sinusitis"
+},
+"icd": {
+"value": "J32.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q24026721"
+},
+"itemLabel": {
+"value": "excess skin"
+},
+"icd": {
+"value": "L98.7"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q25324230"
+},
+"itemLabel": {
+"value": "pancreatic cyst"
+},
+"icd": {
+"value": "K86.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q26695958"
+},
+"itemLabel": {
+"value": "gonococcal infectious diseases"
+},
+"icd": {
+"value": "A54"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q26721126"
+},
+"itemLabel": {
+"value": "pseudopsychopathic schizophrenia"
+},
+"icd": {
+"value": "F21.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q26721384"
+},
+"itemLabel": {
+"value": "schizophrenic reaction"
+},
+"icd": {
+"value": "F23.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q26721384"
+},
+"itemLabel": {
+"value": "schizophrenic reaction"
+},
+"icd": {
+"value": "F21.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q26781137"
+},
+"itemLabel": {
+"value": "premature ventricular contraction"
+},
+"icd": {
+"value": "I49.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28123515"
+},
+"itemLabel": {
+"value": "Oldfield syndrome"
+},
+"icd": {
+"value": "D12.6"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28741649"
+},
+"itemLabel": {
+"value": "symptom-depleted schizophrenia"
+},
+"icd": {
+"value": "F21.5"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28914244"
+},
+"itemLabel": {
+"value": "paranoial schizophrenia"
+},
+"icd": {
+"value": "F22.82"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28923579"
+},
+"itemLabel": {
+"value": "hypochondriacal schizophrenia"
+},
+"icd": {
+"value": "F20.8xx1"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q41411120"
+},
+"itemLabel": {
+"value": "non-progressive congenital ataxia"
+},
+"icd": {
+"value": "G11.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q47108021"
+},
+"itemLabel": {
+"value": "jaw disease"
+},
+"icd": {
+"value": "K10.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q53948161"
+},
+"itemLabel": {
+"value": "therapy-related acute myeloid leukemia"
+},
+"icd": {
+"value": "C92.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q54912204"
+},
+"itemLabel": {
+"value": "forearm injury"
+},
+"icd": {
+"value": "S50-S59"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q98688207"
+},
+"itemLabel": {
+"value": "primary bladder neck obstruction"
+},
+"icd": {
+"value": "Q64.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q100732653"
+},
+"itemLabel": {
+"value": "long covid"
+},
+"icd": {
+"value": "U09.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q106641908"
+},
+"itemLabel": {
+"value": "osteomalacia in pregnancy"
+},
+"icd": {
+"value": "M83.0"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q109314570"
+},
+"itemLabel": {
+"value": "pansinusitis"
+},
+"icd": {
+"value": "J32.4"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q109466005"
+},
+"itemLabel": {
+"value": "purulent meningitis"
+},
+"icd": {
+"value": "G00.9"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q109676339"
+},
+"itemLabel": {
+"value": "peripheral arteriovenous malformation"
+},
+"icd": {
+"value": "Q27.3"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q112609585"
+},
+"itemLabel": {
+"value": "Polymetatarsia"
+},
+"icd": {
+"value": "Q69.2"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q115805608"
+},
+"itemLabel": {
+"value": "patella alta"
+},
+"icd": {
+"value": "M22.8"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q137690901"
+},
+"itemLabel": {
+"value": "Perinephric abscess"
+},
+"icd": {
+"value": "N15.1"
+}
+}
+]
+}
+}

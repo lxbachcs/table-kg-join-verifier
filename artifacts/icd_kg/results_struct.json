@@ -1,0 +1,22 @@
+{
+ "base": {
+  "recall@1_all": 0.9958,
+  "recall@1_drift": 0.9831,
+  "auroc": 0.9924,
+  "ece": 0.0127,
+  "sibling_confusions": 1,
+  "feat_us_per_pair": 33.26
+ },
+ "base_plus_struct": {
+  "recall@1_all": 0.9958,
+  "recall@1_drift": 0.9831,
+  "auroc": 0.992,
+  "ece": 0.0133,
+  "sibling_confusions": 1,
+  "feat_us_per_pair": 19.69
+ },
+ "delta_recall_all": 0.0,
+ "delta_recall_drift": 0.0,
+ "delta_ece": 0.0006,
+ "delta_sibling": 0
+}

@@ -1,0 +1,11 @@
+{
+  "n_diseases": 307,
+  "test": 123,
+  "recall@1": {
+    "exact": 0.0,
+    "fuzzy": 0.0325,
+    "prefix": 0.0325,
+    "embed": 0.9268,
+    "verifier": 0.9431
+  }
+}

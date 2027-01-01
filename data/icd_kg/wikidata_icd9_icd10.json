@@ -1,0 +1,2462 @@
+{
+"results": {
+"bindings": [
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q101971"
+},
+"icd9": {
+"value": "0781"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1035226"
+},
+"icd9": {
+"value": "4568"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1036696"
+},
+"icd9": {
+"value": "9916"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1068323"
+},
+"icd9": {
+"value": "52460"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1069694"
+},
+"icd9": {
+"value": "6216"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1088059"
+},
+"icd9": {
+"value": "5859"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q109676339"
+},
+"icd9": {
+"value": "7476"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1106843"
+},
+"icd9": {
+"value": "3044"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129105"
+},
+"icd9": {
+"value": "25043"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129121"
+},
+"icd9": {
+"value": "7892"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1129338"
+},
+"icd9": {
+"value": "6861"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1138267"
+},
+"icd9": {
+"value": "75562"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1147182"
+},
+"icd9": {
+"value": "7876"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q115805608"
+},
+"icd9": {
+"value": "71789"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q11794042"
+},
+"icd9": {
+"value": "33942"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q11829288"
+},
+"icd9": {
+"value": "4721"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1199732"
+},
+"icd9": {
+"value": "2722"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1200233"
+},
+"icd9": {
+"value": "37487"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q120395"
+},
+"icd9": {
+"value": "6250"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1219219"
+},
+"icd9": {
+"value": "5302"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q12204"
+},
+"icd9": {
+"value": "010"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q124407"
+},
+"icd9": {
+"value": "25001"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1260186"
+},
+"icd9": {
+"value": "5718"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1264268"
+},
+"icd9": {
+"value": "503"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1268495"
+},
+"icd9": {
+"value": "6266"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1275814"
+},
+"icd9": {
+"value": "9882"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1277281"
+},
+"icd9": {
+"value": "4618"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q12775774"
+},
+"icd9": {
+"value": "0031"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1297985"
+},
+"icd9": {
+"value": "3484"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1320276"
+},
+"icd9": {
+"value": "27652"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1324592"
+},
+"icd9": {
+"value": "47875"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q13257137"
+},
+"icd9": {
+"value": "M87422"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1330254"
+},
+"icd9": {
+"value": "7286"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1338684"
+},
+"icd9": {
+"value": "30781"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1344603"
+},
+"icd9": {
+"value": "00804"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1350326"
+},
+"icd9": {
+"value": "9913"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1363741"
+},
+"icd9": {
+"value": "6959"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1365091"
+},
+"icd9": {
+"value": "2728"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1367304"
+},
+"icd9": {
+"value": "6730"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1368943"
+},
+"icd9": {
+"value": "431"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q138885"
+},
+"icd9": {
+"value": "0092"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1399293"
+},
+"icd9": {
+"value": "29012"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1405631"
+},
+"icd9": {
+"value": "7806"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1410851"
+},
+"icd9": {
+"value": "7287"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1419347"
+},
+"icd9": {
+"value": "6720"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1425208"
+},
+"icd9": {
+"value": "7352"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q142807"
+},
+"icd9": {
+"value": "37924"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1432717"
+},
+"icd9": {
+"value": "29525"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q143925"
+},
+"icd9": {
+"value": "5259"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1444550"
+},
+"icd9": {
+"value": "410414"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1453767"
+},
+"icd9": {
+"value": "2978"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1459798"
+},
+"icd9": {
+"value": "74322"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1467339"
+},
+"icd9": {
+"value": "2721"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1506572"
+},
+"icd9": {
+"value": "42732"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1510899"
+},
+"icd9": {
+"value": "56881"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q15218681"
+},
+"icd9": {
+"value": "9946"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1524166"
+},
+"icd9": {
+"value": "75453"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1529650"
+},
+"icd9": {
+"value": "37923"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1550742"
+},
+"icd9": {
+"value": "75564"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1561647"
+},
+"icd9": {
+"value": "7528"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1572538"
+},
+"icd9": {
+"value": "5930"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1573613"
+},
+"icd9": {
+"value": "4540"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1581308"
+},
+"icd9": {
+"value": "3890"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1593600"
+},
+"icd9": {
+"value": "59373"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q160796"
+},
+"icd9": {
+"value": "78009"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1613885"
+},
+"icd9": {
+"value": "0543"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1614115"
+},
+"icd9": {
+"value": "2766"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1620594"
+},
+"icd9": {
+"value": "7041"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1632678"
+},
+"icd9": {
+"value": "5307"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q163469"
+},
+"icd9": {
+"value": "7702"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q16485"
+},
+"icd9": {
+"value": "2451"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q166907"
+},
+"icd9": {
+"value": "33902"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1671489"
+},
+"icd9": {
+"value": "271"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1671598"
+},
+"icd9": {
+"value": "7649"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1687472"
+},
+"icd9": {
+"value": "919"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1688105"
+},
+"icd9": {
+"value": "7325"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17002910"
+},
+"icd9": {
+"value": "7731"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q17012451"
+},
+"icd9": {
+"value": "25950"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1729124"
+},
+"icd9": {
+"value": "4293"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1734755"
+},
+"icd9": {
+"value": "20960"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1741331"
+},
+"icd9": {
+"value": "7843"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1746068"
+},
+"icd9": {
+"value": "810"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1753467"
+},
+"icd9": {
+"value": "7331"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1759560"
+},
+"icd9": {
+"value": "74423"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1760294"
+},
+"icd9": {
+"value": "7560"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1762339"
+},
+"icd9": {
+"value": "45340"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1765564"
+},
+"icd9": {
+"value": "78552"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1783300"
+},
+"icd9": {
+"value": "586"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q180777"
+},
+"icd9": {
+"value": "6181"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1869874"
+},
+"icd9": {
+"value": "78052"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18921119"
+},
+"icd9": {
+"value": "2392"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q189389"
+},
+"icd9": {
+"value": "442"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18966343"
+},
+"icd9": {
+"value": "29550"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18966903"
+},
+"icd9": {
+"value": "29606"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18967342"
+},
+"icd9": {
+"value": "1760"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18968218"
+},
+"icd9": {
+"value": "77989"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q18971615"
+},
+"icd9": {
+"value": "0011"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1901516"
+},
+"icd9": {
+"value": "52410"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q192579"
+},
+"icd9": {
+"value": "32735"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1934449"
+},
+"icd9": {
+"value": "7048"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q194101"
+},
+"icd9": {
+"value": "2594"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1948740"
+},
+"icd9": {
+"value": "3556"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q196788"
+},
+"icd9": {
+"value": "62210"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1970295"
+},
+"icd9": {
+"value": "6261"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1985123"
+},
+"icd9": {
+"value": "73399"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q1996053"
+},
+"icd9": {
+"value": "5771"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q19972185"
+},
+"icd9": {
+"value": "6142"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2003151"
+},
+"icd9": {
+"value": "78261"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2025687"
+},
+"icd9": {
+"value": "27503"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2060353"
+},
+"icd9": {
+"value": "33522"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2076966"
+},
+"icd9": {
+"value": "0785"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q209647"
+},
+"icd9": {
+"value": "2910"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2096745"
+},
+"icd9": {
+"value": "2776"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2141001"
+},
+"icd9": {
+"value": "9915"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2161683"
+},
+"icd9": {
+"value": "69282"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q216866"
+},
+"icd9": {
+"value": "6781"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2213687"
+},
+"icd9": {
+"value": "7202"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q221463"
+},
+"icd9": {
+"value": "5579"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2258219"
+},
+"icd9": {
+"value": "3059"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q225957"
+},
+"icd9": {
+"value": "7845"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2270671"
+},
+"icd9": {
+"value": "1275"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2323502"
+},
+"icd9": {
+"value": "0461"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2373700"
+},
+"icd9": {
+"value": "0052"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2438516"
+},
+"icd9": {
+"value": "5198"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2496447"
+},
+"icd9": {
+"value": "666"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2507454"
+},
+"icd9": {
+"value": "2554"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2520684"
+},
+"icd9": {
+"value": "2130"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2533616"
+},
+"icd9": {
+"value": "6953"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2546232"
+},
+"icd9": {
+"value": "7540"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2555537"
+},
+"icd9": {
+"value": "78093"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q25787"
+},
+"icd9": {
+"value": "6299"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2581333"
+},
+"icd9": {
+"value": "3102"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2622199"
+},
+"icd9": {
+"value": "4659"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2625993"
+},
+"icd9": {
+"value": "9895"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2632078"
+},
+"icd9": {
+"value": "5646"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2633143"
+},
+"icd9": {
+"value": "6268"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q268594"
+},
+"icd9": {
+"value": "78009"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2774221"
+},
+"icd9": {
+"value": "1969"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q281490"
+},
+"icd9": {
+"value": "7883"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2855814"
+},
+"icd9": {
+"value": "29500"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2856379"
+},
+"icd9": {
+"value": "73730"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28693"
+},
+"icd9": {
+"value": "634634"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q28923579"
+},
+"icd9": {
+"value": "2958"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2915477"
+},
+"icd9": {
+"value": "2662"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2916477"
+},
+"icd9": {
+"value": "6461"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2933021"
+},
+"icd9": {
+"value": "96971"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2946952"
+},
+"icd9": {
+"value": "7210"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2964437"
+},
+"icd9": {
+"value": "75659"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q2966706"
+},
+"icd9": {
+"value": "70589"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3005579"
+},
+"icd9": {
+"value": "7244"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3020720"
+},
+"icd9": {
+"value": "74741"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3025883"
+},
+"icd9": {
+"value": "25002"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3046374"
+},
+"icd9": {
+"value": "1177"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3128789"
+},
+"icd9": {
+"value": "56723"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3134276"
+},
+"icd9": {
+"value": "5530"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3145111"
+},
+"icd9": {
+"value": "37840"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3148841"
+},
+"icd9": {
+"value": "27701"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q318005"
+},
+"icd9": {
+"value": "78836"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3208830"
+},
+"icd9": {
+"value": "29560"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q322370"
+},
+"icd9": {
+"value": "74362"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3241451"
+},
+"icd9": {
+"value": "278"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3281285"
+},
+"icd9": {
+"value": "2727"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3281296"
+},
+"icd9": {
+"value": "70909"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3288116"
+},
+"icd9": {
+"value": "1280"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3288122"
+},
+"icd9": {
+"value": "2999"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q33121"
+},
+"icd9": {
+"value": "9995"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3338677"
+},
+"icd9": {
+"value": "2773"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3348621"
+},
+"icd9": {
+"value": "4142"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3377653"
+},
+"icd9": {
+"value": "811"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3399863"
+},
+"icd9": {
+"value": "76622"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q340548"
+},
+"icd9": {
+"value": "5360"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3408668"
+},
+"icd9": {
+"value": "6983"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3410750"
+},
+"icd9": {
+"value": "9194"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3445377"
+},
+"icd9": {
+"value": "2991"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3493588"
+},
+"icd9": {
+"value": "1048"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3500973"
+},
+"icd9": {
+"value": "2726"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3518022"
+},
+"icd9": {
+"value": "8404"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3543799"
+},
+"icd9": {
+"value": "61179"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3617336"
+},
+"icd9": {
+"value": "4139"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3629026"
+},
+"icd9": {
+"value": "7440"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q369262"
+},
+"icd9": {
+"value": "2533"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3740609"
+},
+"icd9": {
+"value": "477477"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3740798"
+},
+"icd9": {
+"value": "6191"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3774229"
+},
+"icd9": {
+"value": "6948"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q377493"
+},
+"icd9": {
+"value": "31323"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3792460"
+},
+"icd9": {
+"value": "4321"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3854686"
+},
+"icd9": {
+"value": "3203"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q388626"
+},
+"icd9": {
+"value": "30743074"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q390217"
+},
+"icd9": {
+"value": "67640"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3908490"
+},
+"icd9": {
+"value": "2771"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3961649"
+},
+"icd9": {
+"value": "7771"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q3961701"
+},
+"icd9": {
+"value": "9881"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4059313"
+},
+"icd9": {
+"value": "1254"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4086828"
+},
+"icd9": {
+"value": "36847"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4097126"
+},
+"icd9": {
+"value": "1251"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4138762"
+},
+"icd9": {
+"value": "2689"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4138763"
+},
+"icd9": {
+"value": "2651"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4198677"
+},
+"icd9": {
+"value": "2509"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q423927"
+},
+"icd9": {
+"value": "3838"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q424317"
+},
+"icd9": {
+"value": "7890"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4338646"
+},
+"icd9": {
+"value": "732"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4346962"
+},
+"icd9": {
+"value": "2914"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4351777"
+},
+"icd9": {
+"value": "2827"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q448747"
+},
+"icd9": {
+"value": "495"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4497153"
+},
+"icd9": {
+"value": "04186"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4523719"
+},
+"icd9": {
+"value": "29591"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q460591"
+},
+"icd9": {
+"value": "9933"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4665123"
+},
+"icd9": {
+"value": "72973"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q4674430"
+},
+"icd9": {
+"value": "7060"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q471812"
+},
+"icd9": {
+"value": "3685"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q472664"
+},
+"icd9": {
+"value": "2154"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q478389"
+},
+"icd9": {
+"value": "7370"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q486485"
+},
+"icd9": {
+"value": "7823"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5073466"
+},
+"icd9": {
+"value": "193"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q510236"
+},
+"icd9": {
+"value": "3005"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q511818"
+},
+"icd9": {
+"value": "7817"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5142470"
+},
+"icd9": {
+"value": "4430"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5159188"
+},
+"icd9": {
+"value": "7335"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5166383"
+},
+"icd9": {
+"value": "37883"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5178867"
+},
+"icd9": {
+"value": "6412"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5191403"
+},
+"icd9": {
+"value": "71290"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q525075"
+},
+"icd9": {
+"value": "75732"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5360758"
+},
+"icd9": {
+"value": "61182"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q53829"
+},
+"icd9": {
+"value": "2410"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5437988"
+},
+"icd9": {
+"value": "27781"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q552233"
+},
+"icd9": {
+"value": "6205"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q558404"
+},
+"icd9": {
+"value": "5711"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q558623"
+},
+"icd9": {
+"value": "37931"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q56002"
+},
+"icd9": {
+"value": "4271"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q565276"
+},
+"icd9": {
+"value": "7243"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q586878"
+},
+"icd9": {
+"value": "7714"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q58833963"
+},
+"icd9": {
+"value": "2391"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q589612"
+},
+"icd9": {
+"value": "2127"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5898279"
+},
+"icd9": {
+"value": "2701"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q593277"
+},
+"icd9": {
+"value": "6930"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q59484501"
+},
+"icd9": {
+"value": "6482"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q5988903"
+},
+"icd9": {
+"value": "7050"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6057394"
+},
+"icd9": {
+"value": "72290"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q615363"
+},
+"icd9": {
+"value": "7235"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q62019625"
+},
+"icd9": {
+"value": "5714"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q625506"
+},
+"icd9": {
+"value": "644"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q625935"
+},
+"icd9": {
+"value": "7543"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6279182"
+},
+"icd9": {
+"value": "7803"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q629515"
+},
+"icd9": {
+"value": "2921"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q640836"
+},
+"icd9": {
+"value": "317"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6469117"
+},
+"icd9": {
+"value": "43491"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6523346"
+},
+"icd9": {
+"value": "M87423"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q653200"
+},
+"icd9": {
+"value": "734"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q653383"
+},
+"icd9": {
+"value": "7361"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6543217"
+},
+"icd9": {
+"value": "6978"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q656199"
+},
+"icd9": {
+"value": "3336"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q658873"
+},
+"icd9": {
+"value": "69282"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6743514"
+},
+"icd9": {
+"value": "51181"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q685200"
+},
+"icd9": {
+"value": "3868"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q68833"
+},
+"icd9": {
+"value": "829"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q688949"
+},
+"icd9": {
+"value": "4473"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q6896359"
+},
+"icd9": {
+"value": "05472"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q690210"
+},
+"icd9": {
+"value": "7811"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q693442"
+},
+"icd9": {
+"value": "8521"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q695954"
+},
+"icd9": {
+"value": "3078"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q697117"
+},
+"icd9": {
+"value": "7222"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170403"
+},
+"icd9": {
+"value": "3465"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170405"
+},
+"icd9": {
+"value": "7515"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7170418"
+},
+"icd9": {
+"value": "36474"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7202556"
+},
+"icd9": {
+"value": "7560"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7234207"
+},
+"icd9": {
+"value": "37741"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7234232"
+},
+"icd9": {
+"value": "34839"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7240236"
+},
+"icd9": {
+"value": "42761"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7255172"
+},
+"icd9": {
+"value": "295"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7256456"
+},
+"icd9": {
+"value": "3108"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7263138"
+},
+"icd9": {
+"value": "5720"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q733616"
+},
+"icd9": {
+"value": "0171"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7356544"
+},
+"icd9": {
+"value": "123"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q736599"
+},
+"icd9": {
+"value": "6060"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q736776"
+},
+"icd9": {
+"value": "72632"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q737712"
+},
+"icd9": {
+"value": "75901"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q738101"
+},
+"icd9": {
+"value": "0913"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q740731"
+},
+"icd9": {
+"value": "9950"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q748376"
+},
+"icd9": {
+"value": "7596"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q754031"
+},
+"icd9": {
+"value": "5180"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7607891"
+},
+"icd9": {
+"value": "72704"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7834208"
+},
+"icd9": {
+"value": "9998"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q7900855"
+},
+"icd9": {
+"value": "187"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q794072"
+},
+"icd9": {
+"value": "7906"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q796150"
+},
+"icd9": {
+"value": "69589"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q797708"
+},
+"icd9": {
+"value": "34489"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q8041552"
+},
+"icd9": {
+"value": "36861"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q816422"
+},
+"icd9": {
+"value": "6253"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q816912"
+},
+"icd9": {
+"value": "34489"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q81867"
+},
+"icd9": {
+"value": "2702"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q824292"
+},
+"icd9": {
+"value": "2761"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q838145"
+},
+"icd9": {
+"value": "6231"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q848662"
+},
+"icd9": {
+"value": "42741"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q881811"
+},
+"icd9": {
+"value": "6945"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q890167"
+},
+"icd9": {
+"value": "07811"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917069"
+},
+"icd9": {
+"value": "72888"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q917620"
+},
+"icd9": {
+"value": "6819"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q923164"
+},
+"icd9": {
+"value": "31531"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q923339"
+},
+"icd9": {
+"value": "72691"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q9334248"
+},
+"icd9": {
+"value": "2958"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q936382"
+},
+"icd9": {
+"value": "27541"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q9386039"
+},
+"icd9": {
+"value": "771"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q951639"
+},
+"icd9": {
+"value": "30013"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q955454"
+},
+"icd9": {
+"value": "75561"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q961331"
+},
+"icd9": {
+"value": "685"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q970208"
+},
+"icd9": {
+"value": "5738"
+}
+},
+{
+"item": {
+"value": "http://www.wikidata.org/entity/Q979049"
+},
+"icd9": {
+"value": "6958"
+}
+}
+]
+}
+}

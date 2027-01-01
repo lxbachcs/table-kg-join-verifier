@@ -1,0 +1,53 @@
+{
+ "n_records": 449,
+ "test": 180,
+ "dtype_counts": {
+  "hier": 38,
+  "xvocab": 106,
+  "corrupt": 36
+ },
+ "recall@1": {
+  "exact": 0.0111,
+  "fuzzy": 0.2833,
+  "prefix": 0.3167,
+  "embed": 0.8778,
+  "verifier": 0.9444
+ },
+ "recall@1_by_dtype": {
+  "hier": {
+   "exact": 0.0,
+   "fuzzy": 0.8421,
+   "prefix": 1.0,
+   "embed": 0.7368,
+   "verifier": 1.0
+  },
+  "xvocab": {
+   "exact": 0.0094,
+   "fuzzy": 0.0,
+   "prefix": 0.0094,
+   "embed": 1.0,
+   "verifier": 1.0
+  },
+  "corrupt": {
+   "exact": 0.0278,
+   "fuzzy": 0.5278,
+   "prefix": 0.5,
+   "embed": 0.6667,
+   "verifier": 0.7222
+  }
+ },
+ "sig_verifier_vs": {
+  "embed": [
+   0.0667,
+   0.0146
+  ],
+  "prefix": [
+   0.6278,
+   0.0
+  ],
+  "fuzzy": [
+   0.6611,
+   0.0
+  ]
+ }
+}

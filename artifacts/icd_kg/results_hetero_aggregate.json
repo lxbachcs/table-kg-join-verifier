@@ -1,0 +1,25 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "mean": {
+  "exact": 0.0133,
+  "fuzzy": 0.2967,
+  "prefix": 0.3089,
+  "embed": 0.8367,
+  "verifier": 0.9044
+ },
+ "sd": {
+  "exact": 0.0115,
+  "fuzzy": 0.025,
+  "prefix": 0.0366,
+  "embed": 0.0424,
+  "verifier": 0.0234
+ },
+ "sig_vs_embed": "3/5",
+ "sig_vs_prefix": "5/5"
+}

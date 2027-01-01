@@ -1,0 +1,26 @@
+{
+  "config": {
+    "corrupt_frac": 0.5,
+    "test": 236,
+    "test_drift": 69,
+    "runtime_s": 171.1
+  },
+  "r1_all": {
+    "cross_encoder": 0.8814,
+    "prefix": 0.9322,
+    "embed": 0.8983
+  },
+  "r1_drift": {
+    "cross_encoder": 0.5942,
+    "prefix": 0.7826,
+    "embed": 0.6522
+  },
+  "sig_ce_vs_prefix": [
+    -0.0508,
+    0.9908
+  ],
+  "sig_ce_vs_embed": [
+    -0.0169,
+    0.9789
+  ]
+}
